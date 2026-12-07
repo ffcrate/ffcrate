@@ -1,0 +1,8 @@
+[package]
+name = "ffcrate-build-properties"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Validated configuration for Apple and Android builds"

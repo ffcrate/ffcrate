@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-app-intents"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Application actions linked from OS shortcuts and App Intents"
+
+[dependencies]
+ffcrate-system = { workspace = true }

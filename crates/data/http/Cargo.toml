@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-http"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Platform HTTPS transport shared by FFCrate assets and updates"
+
+[target.'cfg(target_os = "android")'.dependencies]
+ffcrate-android-bridge = { workspace = true }

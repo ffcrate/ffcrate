@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "name": "Chat composer and software keyboard",
+  "steps": [
+    {"op":"open","route":"/chat-composer/","label":"Open the shared Storybook story"},
+    {"op":"expect","selector":{"role":"TextArea","name":"Message"},"value":"","keyboard":"hidden","remember":"closed","label":"Measure the collapsed composer"},
+    {"op":"capture","name":"chat-closed"},
+    {"op":"trace","state":"start"},
+    {"op":"tap","selector":{"role":"TextArea","name":"Message"}},
+    {"op":"expect","selector":{"role":"TextArea","name":"Message"},"focused":true,"keyboard":"shown","aboveKeyboard":true,"label":"Verify the real software keyboard and visible editor"},
+    {"op":"type","text":"Handoff 1\nHandoff 2\nHandoff 3\nHandoff 4"},
+    {"op":"expect","selector":{"role":"TextArea","name":"Message"},"value":"Handoff 1\nHandoff 2\nHandoff 3\nHandoff 4","heightAbove":"closed","keyboard":"shown","aboveKeyboard":true,"label":"Verify growth above the keyboard"},
+    {"op":"capture","name":"chat-editing"},
+    {"op":"tap","selector":{"role":"Button","name":"Send"}},
+    {"op":"expect","selector":{"role":"Text","name":"Handoff 1\nHandoff 2\nHandoff 3\nHandoff 4"},"label":"Verify the message reached the history"},
+    {"op":"expect","selector":{"role":"TextArea","name":"Message"},"value":"","label":"The draft clears after sending"},
+    {"op":"keyboard","state":"hide"},
+    {"op":"expect","selector":{"role":"TextArea","name":"Message"},"keyboard":"hidden","label":"Verify keyboard dismissal"},
+    {"op":"capture","name":"chat-sent"},
+    {"op":"trace","state":"stop"}
+  ]
+}

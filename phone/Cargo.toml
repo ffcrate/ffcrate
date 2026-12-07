@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-phone"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Offline international phone input and country metadata"
+
+[dependencies]
+ffcrate-mask = { workspace = true }

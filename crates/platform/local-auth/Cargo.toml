@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-local-auth"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Platform user presence and biometric authentication"
+
+[dependencies]
+ffcrate-secrets = { workspace = true, features = ["local-auth"] }

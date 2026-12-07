@@ -1,0 +1,18 @@
+[package]
+name = "ffcrate-transfer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Durable, verified and resumable application downloads"
+
+[dependencies]
+ffcrate-system = { workspace = true }
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+ffcrate-http = { workspace = true }
+ffcrate-files = { workspace = true }
+ffcrate-storage = { workspace = true }
+ffcrate-crypto = { workspace = true }
+ffcrate-network = { workspace = true }

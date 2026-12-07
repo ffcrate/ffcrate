@@ -1,0 +1,12 @@
+[package]
+name = "ffcrate-live-transcription"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Typed audio recordings with live, on-device transcripts"
+
+[dependencies]
+ffcrate-system = { workspace = true }
+ffcrate-speech = { workspace = true }

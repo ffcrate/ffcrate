@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "name": "Counter on a live Storybook target",
+  "steps": [
+    {"op":"open","route":"/counter/"},
+    {"op":"expect","selector":{"role":"Button","name":"Reset count"}},
+    {"op":"tap","selector":{"role":"Button","name":"Reset count"}},
+    {"op":"expect","selector":{"role":"Text","name":"Next count · 1"}},
+    {"op":"trace","state":"start"},
+    {"op":"tap","selector":{"role":"Button","name":"Increment"}},
+    {"op":"expect","selector":{"role":"Text","name":"Next count · 2"}},
+    {"op":"capture","name":"counter"},
+    {"op":"trace","state":"stop"}
+  ]
+}

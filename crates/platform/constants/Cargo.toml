@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-constants"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Typed build and host constants"
+
+[dependencies]
+ffcrate-application = { workspace = true }

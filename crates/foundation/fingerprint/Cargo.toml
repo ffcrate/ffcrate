@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-fingerprint"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Deterministic fingerprints and change reports for FFCrate build inputs"
+
+[dependencies]
+ffcrate-crypto = { workspace = true }

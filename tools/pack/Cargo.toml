@@ -1,0 +1,33 @@
+[package]
+name = "ffcrate-pack"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+publish = false
+default-run = "ffcrate-pack"
+
+[features]
+webview2-runtime = ["dep:ffcrate-webview"]
+webview2-bootstrapper = ["webview2-runtime", "dep:ffcrate-http"]
+
+[dependencies]
+ffcrate = { workspace = true, default-features = true, features = ["i18n", "ota"] }
+ffcrate-i18n = { workspace = true, features = ["system"] }
+
+[target.'cfg(windows)'.dependencies]
+ffcrate-http = { workspace = true, optional = true }
+ffcrate-webview = { workspace = true, optional = true }
+
+[[bin]]
+name = "ffcrate-pack"
+path = "src/main.rs"
+
+[[bin]]
+name = "ffcrate-setup"
+path = "src/bin/setup.rs"
+
+[[bin]]
+name = "ffcrate-uninstall"
+path = "src/bin/uninstall.rs"

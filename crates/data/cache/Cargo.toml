@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-cache"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Grouped disk and memory LRU caches for FFCrate"
+
+[dependencies]
+ffcrate-files = { workspace = true }

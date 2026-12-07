@@ -1,0 +1,26 @@
+[package]
+name = "ffcrate-gallery-scene"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+publish = false
+
+[features]
+native-studio = ["ffcrate/desktop", "dep:ffcrate-icon-font"]
+mobile-studio = ["native-studio", "ffcrate/mobile"]
+native-updates = ["ffcrate/ota"]
+
+[dependencies]
+ffcrate-graphics = { workspace = true }
+ffcrate-bottom-sheet = { workspace = true }
+ffcrate = { workspace = true, features = ["viewport", "lottie", "audio", "video", "network", "app-info", "document-services", "blob", "transfer", "share-inbox", "speech", "live-transcription"] }
+ffcrate-table = { workspace = true }
+ffcrate-html = { workspace = true }
+ffcrate-charts = { workspace = true }
+ffcrate-maps = { workspace = true }
+ffcrate-icon-font = { workspace = true, optional = true }
+
+[build-dependencies]
+ffcrate-icon-font = { workspace = true }

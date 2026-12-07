@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Bottom Sheet keyboard and detents on mobile",
+  "steps": [
+    {"op": "open", "route": "/components/bottom-sheet/"},
+    {"op": "expect", "selector": {"role": "Button", "name": "Open sheet"}},
+    {"op": "activate", "selector": {"role": "Button", "name": "Controls"}},
+    {"op": "expect", "selector": {"role": "Button", "name": "Reset"}},
+    {"op": "activate", "selector": {"role": "Button", "name": "Reset"}},
+    {"op": "activate", "selector": {"role": "Button", "name": "Close tools"}},
+    {"op": "expect", "selector": {"role": "Button", "name": "Open sheet"}, "keyboard": "hidden"},
+    {"op": "tap", "selector": {"role": "Button", "name": "Open sheet"}},
+    {"op": "expect", "selector": {"role": "TextField", "name": "Note"}, "value": "", "keyboard": "hidden"},
+    {"op": "tap", "selector": {"role": "TextField", "name": "Note"}},
+    {"op": "expect", "selector": {"role": "TextField", "name": "Note"}, "focused": true, "aboveKeyboard": true, "keyboard": "shown"},
+    {"op": "expect", "selector": {"role": "Button", "name": "Apply filters"}, "aboveKeyboard": true},
+    {"op": "type", "text": "Keep this note"},
+    {"op": "expect", "selector": {"role": "TextField", "name": "Note"}, "value": "Keep this note", "aboveKeyboard": true},
+    {"op": "capture", "name": "sheet-with-keyboard"},
+    {"op": "keyboard", "state": "hide"},
+    {"op": "expect", "selector": {"role": "TextField", "name": "Note"}, "value": "Keep this note", "keyboard": "hidden"},
+    {"op": "tap", "selector": {"role": "Button", "name": "Expand bottom sheet"}},
+    {"op": "expect", "selector": {"role": "Button", "name": "Collapse bottom sheet"}, "keyboard": "hidden"},
+    {"op": "tap", "selector": {"role": "Button", "name": "Close"}},
+    {"op": "expect", "selector": {"role": "Button", "name": "Open sheet"}, "keyboard": "hidden"}
+  ]
+}

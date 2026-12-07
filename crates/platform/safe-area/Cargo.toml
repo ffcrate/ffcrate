@@ -1,0 +1,8 @@
+[package]
+name = "ffcrate-safe-area"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Dependency-free safe area measurements for FFCrate"

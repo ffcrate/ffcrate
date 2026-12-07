@@ -1,0 +1,12 @@
+[package]
+name = "ffcrate-video"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Video playback, presentation and frame extraction"
+
+[dependencies]
+ffcrate-system = { workspace = true }
+ffcrate-playback = { workspace = true }

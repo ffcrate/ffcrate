@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-storage"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "First-party memory-mapped typed key-value store"
+
+[dependencies]
+ffcrate-files = { workspace = true }

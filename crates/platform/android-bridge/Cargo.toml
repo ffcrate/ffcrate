@@ -1,0 +1,8 @@
+[package]
+name = "ffcrate-android-bridge"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "First-party Android framework service bridge for FFCrate"

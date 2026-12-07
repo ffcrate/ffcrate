@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-snapshot"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Typed component snapshot requests"
+
+[dependencies]
+ffcrate-system = { workspace = true }

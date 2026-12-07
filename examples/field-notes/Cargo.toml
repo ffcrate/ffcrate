@@ -1,0 +1,26 @@
+[package]
+name = "ffcrate-field-notes"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Network, browser files and a local access flow for the FFCrate guides"
+publish = false
+
+[features]
+device-auth = ["ffcrate/desktop", "ffcrate/local-auth"]
+
+[dependencies]
+ffcrate.workspace = true
+ffcrate-blob.workspace = true
+ffcrate-transfer.workspace = true
+
+[dev-dependencies]
+ffcrate-crypto.workspace = true
+ffcrate-testkit.workspace = true
+
+[[example]]
+name = "device-access"
+path = "src/device_access.rs"
+required-features = ["device-auth"]

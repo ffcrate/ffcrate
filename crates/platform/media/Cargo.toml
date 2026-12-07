@@ -1,0 +1,18 @@
+[package]
+name = "ffcrate-media"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Camera, Live Photos and file image transformations"
+
+[features]
+lottie-raster = ["ffcrate-image/svg"]
+webrtc = ["dep:ffcrate-webrtc"]
+
+[dependencies]
+ffcrate-image = { workspace = true }
+ffcrate-media-stream = { workspace = true }
+ffcrate-system = { workspace = true }
+ffcrate-webrtc = { workspace = true, optional = true }

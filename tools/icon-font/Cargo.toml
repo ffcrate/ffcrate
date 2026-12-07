@@ -1,0 +1,16 @@
+[package]
+name = "ffcrate-icon-font"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+publish = false
+description = "First-party SVG to TrueType icon font compiler and Rust binding generator"
+
+[[bin]]
+name = "ffcrate-icon"
+path = "src/main.rs"
+
+[dependencies]
+ffcrate-image = { workspace = true, features = ["svg"] }

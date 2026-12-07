@@ -1,0 +1,7 @@
+html:has(.embedded-story), body.embedded-story { background: var(--ff-background, #f6f7f9); }
+.embedded-story .shell { margin: 0; padding: 7px; max-width: none; }
+.embedded-story [data-ff-surface] { padding: 10px !important; border-radius: 0 !important; }
+.embedded-story [data-ff-surface] > :is(header, nav),
+.embedded-story main > :is(h1, p),
+.embedded-story .site-footer { display: none !important; }
+.embedded-story main { min-height: 0; }

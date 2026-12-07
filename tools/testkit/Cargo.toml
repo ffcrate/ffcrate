@@ -1,0 +1,15 @@
+[package]
+name = "ffcrate-testkit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+exclude = ["/tests/storybook.rs"]
+description = "Deterministic scene, input, and accessibility testing for FFCrate"
+
+[dependencies]
+ffcrate = { workspace = true }
+
+[dev-dependencies]
+ffcrate-gallery-scene = { workspace = true }

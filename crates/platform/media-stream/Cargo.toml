@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-media-stream"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Shared camera, display, PCM and recording requests across FFCrate hosts"
+
+[dependencies]
+ffcrate-system = { workspace = true }

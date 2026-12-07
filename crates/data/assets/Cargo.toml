@@ -1,0 +1,16 @@
+[package]
+name = "ffcrate-assets"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Bundled, local and network assets for FFCrate"
+
+[features]
+cache = ["dep:ffcrate-cache"]
+
+[dependencies]
+ffcrate-files = { workspace = true }
+ffcrate-http = { workspace = true }
+ffcrate-cache = { workspace = true, optional = true }

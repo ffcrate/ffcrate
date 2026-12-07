@@ -1,0 +1,10 @@
+[package]
+name = "ffcrate-dnd"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Stable-key swap and move operations for sortable user interfaces"
+
+[dependencies]

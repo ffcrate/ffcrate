@@ -1,0 +1,12 @@
+[package]
+name = "ffcrate-audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Audio playback and recording"
+
+[dependencies]
+ffcrate-system = { workspace = true }
+ffcrate-playback = { workspace = true }

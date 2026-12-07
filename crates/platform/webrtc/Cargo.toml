@@ -1,0 +1,12 @@
+[package]
+name = "ffcrate-webrtc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Optional FFCrate WebRTC peer connections, data channels and ICE controls"
+
+[dependencies]
+ffcrate-media-stream = { workspace = true }
+ffcrate-system = { workspace = true }

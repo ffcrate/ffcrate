@@ -1,0 +1,479 @@
+(заголовок, WindowSpec)	(заголовок, WindowSpec)	(title, WindowSpec)	(标题, WindowSpec)	(Titel, WindowSpec)	(título, WindowSpec)
+(текст, TextStyle)	(текст, TextStyle)	(text, TextStyle)	(文本, TextStyle)	(Text, TextStyle)	(texto, TextStyle)
+API и стандарты	API и стандарты	APIs and standards	API 与标准	APIs und Standards	API y estándares
+Build Field Notes	Создайте Field Notes	Build Field Notes	构建 Field Notes	Field Notes entwickeln	Crea Field Notes
+Build Night Signal	Создайте Night Signal	Build Night Signal	构建 Night Signal	Night Signal entwickeln	Crea Night Signal
+Build a listening room with cover art, a saved library and a working player. ⟦0⟧	Создайте музыкальное приложение с обложками, сохранённой медиатекой и плеером. ⟦0⟧	Build a listening room with cover art, a saved library and a working player. ⟦0⟧	构建一个音乐应用，包含封面、可保存的音乐库和播放器。⟦0⟧	Entwickeln Sie eine Musik-App mit Coverbildern, einer gespeicherten Bibliothek und einem Player. ⟦0⟧	Crea una aplicación de música con portadas, una biblioteca guardada y un reproductor. ⟦0⟧
+Build a second small app to practice network requests, durable drafts and local access. ⟦0⟧	Создайте второе небольшое приложение и поработайте с сетевыми запросами, сохранением черновиков и локальным доступом. ⟦0⟧	Build a second small app to practice network requests, durable drafts and local access. ⟦0⟧	再构建一个小型应用，练习网络请求、持久保存草稿和本地访问控制。⟦0⟧	Entwickeln Sie eine zweite kleine App und üben Sie Netzwerkanfragen, dauerhafte Entwürfe und lokalen Zugriff. ⟦0⟧	Crea una segunda aplicación pequeña para practicar las solicitudes de red, el guardado de borradores y el acceso local. ⟦0⟧
+Build the route from the record	Постройте маршрут по записи трека	Build the route from the record	根据曲目记录构建路由	Route aus dem Titeldatensatz erstellen	Construye la ruta a partir de los datos de la pista
+Build the route from the record {#stack}	Постройте маршрут по записи трека {#stack}	Build the route from the record {#stack}	根据曲目记录构建路由 {#stack}	Route aus dem Titeldatensatz erstellen {#stack}	Construye la ruta a partir de los datos de la pista {#stack}
+Button sizes	Размеры кнопок	Button sizes	按钮尺寸	Schaltflächengrößen	Tamaños de botón
+CLI и MCP	CLI и MCP	CLI and MCP	CLI 与 MCP	CLI und MCP	CLI y MCP
+Check device services	Проверить сервисы устройства	Check device services	检查设备服务	Gerätedienste prüfen	Comprobar servicios del dispositivo
+Checkbox и смешанное состояние.	Checkbox со смешанным состоянием.	Checkbox with a mixed state.	带混合状态的 Checkbox。	Checkbox mit gemischtem Zustand.	Checkbox con estado mixto.
+Desktop host	Desktop-хост	Desktop host	桌面宿主	Desktop-Host	Host de escritorio
+FFCrate / WORKSPACE	FFCrate / Рабочая область	FFCrate / WORKSPACE	FFCrate / 工作区	FFCrate / Arbeitsbereich	FFCrate / Área de trabajo
+FFCrate · Документация	FFCrate · Документация	FFCrate · Documentation	FFCrate · 文档	FFCrate · Dokumentation	FFCrate · Documentación
+FFCrate, главная	FFCrate, главная	FFCrate home	FFCrate 首页	FFCrate-Startseite	Inicio de FFCrate
+Feature	Фича	Feature	功能	Feature	Característica
+Feature desktop входит в настройки по умолчанию. На macOS требуются Xcode Command Line Tools, на Windows совместимые линкер и SDK.	Фича desktop включена по умолчанию. Для macOS нужны Xcode Command Line Tools, для Windows — совместимые линкер и SDK.	The desktop feature is enabled by default. macOS requires the Xcode Command Line Tools. Windows requires a compatible linker and SDK.	desktop 功能默认启用。macOS 需要 Xcode Command Line Tools，Windows 需要兼容的链接器和 SDK。	Das Feature desktop ist standardmäßig aktiviert. Für macOS werden die Xcode Command Line Tools benötigt, für Windows ein kompatibler Linker und ein passendes SDK.	La característica desktop está activada por defecto. macOS requiere las herramientas de línea de comandos de Xcode y Windows, un enlazador y un SDK compatibles.
+Fetch a brief from the network	Загрузите задание по сети	Fetch a brief from the network	从网络获取任务说明	Projektbeschreibung aus dem Netz laden	Descarga la descripción del proyecto
+FileSystem (legacy)	FileSystem (прежняя версия)	FileSystem (legacy)	FileSystem（旧版）	FileSystem (Legacy)	FileSystem (versión anterior)
+Flutter packages	Пакеты Flutter	Flutter packages	Flutter 软件包	Flutter-Pakete	Paquetes de Flutter
+Gate a workspace with local access	Ограничьте доступ к рабочей области	Gate a workspace with local access	保护工作区的本地访问	Lokalen Zugriff auf den Arbeitsbereich absichern	Protege el acceso local al espacio de trabajo
+Layout measurements	Размеры макета	Layout measurements	布局尺寸	Layoutmaße	Medidas del diseño
+Markdown для агентов	Markdown для агентов	Markdown for agents	供智能体使用的 Markdown	Markdown für Agenten	Markdown para agentes
+MediaLibrary (legacy)	MediaLibrary (прежняя версия)	MediaLibrary (legacy)	MediaLibrary（旧版）	MediaLibrary (Legacy)	MediaLibrary (versión anterior)
+MenuBarExtra показывает панель из FFCrate в системном меню или трее. Worker может продолжать работу при закрытых окнах.	MenuBarExtra открывает панель FFCrate из строки меню macOS или области уведомлений Windows. Worker может работать после закрытия окон.	MenuBarExtra opens a FFCrate panel from the macOS menu bar or Windows notification area. A Worker can keep running after the windows close.	MenuBarExtra 可从 macOS 菜单栏或 Windows 通知区域打开 FFCrate 面板。窗口关闭后，Worker 可以继续运行。	MenuBarExtra öffnet ein FFCrate-Panel aus der macOS-Menüleiste oder dem Windows-Infobereich. Ein Worker kann nach dem Schließen der Fenster weiterlaufen.	MenuBarExtra abre un panel de FFCrate desde la barra de menús de macOS o el área de notificación de Windows. Un Worker puede seguir ejecutándose tras cerrar las ventanas.
+Next	Далее	Next	下一页	Weiter	Siguiente
+Platform checks	Проверка платформы	Platform checks	平台检查	Plattformprüfungen	Comprobaciones de la plataforma
+Presses: ⟦0⟧	Нажатий: ⟦0⟧	Presses: ⟦0⟧	按压次数：⟦0⟧	Tastendrücke: ⟦0⟧	Pulsaciones: ⟦0⟧
+Previous	Назад	Previous	上一页	Zurück	Anterior
+Project Atlas	Проект Atlas	Project Atlas	Atlas 项目	Projekt Atlas	Proyecto Atlas
+Project note	Заметка о проекте	Project note	项目笔记	Projektnotiz	Nota del proyecto
+Project report	Отчёт по проекту	Project report	项目报告	Projektbericht	Informe del proyecto
+Projects	Проекты	Projects	项目	Projekte	Proyectos
+Quick start	Быстрый старт	Quick start	快速开始	Schnellstart	Inicio rápido
+Restore a session from a file	Восстановите сеанс из файла	Restore a session from a file	从文件恢复会话	Sitzung aus einer Datei wiederherstellen	Restaura una sesión desde un archivo
+Review checklist	Список проверок	Review checklist	评审清单	Prüfliste	Lista de revisión
+RichDocument editor	Редактор RichDocument	RichDocument editor	RichDocument 编辑器	RichDocument-Editor	Editor de RichDocument
+RichDocument editor⟦0⟧	Редактор RichDocument⟦0⟧	RichDocument editor⟦0⟧	RichDocument 编辑器⟦0⟧	RichDocument-Editor⟦0⟧	Editor de RichDocument⟦0⟧
+Running platform checks…	Проверка платформы…	Running platform checks…	正在检查平台…	Plattform wird geprüft…	Comprobando la plataforma…
+Rust enum	Перечисление Rust	Rust enum	Rust 枚举	Rust-Enum	Enum de Rust
+Scene::view получает Model и View. Хост отправляет Action в Scene::update и выполняет команды для окна. Макрос view! собирает дерево Node из JSX-разметки.	Scene::view получает Model и View. Хост передаёт Action в Scene::update и выполняет команды окна. Макрос view! собирает дерево Node из JSX.	Scene::view receives Model and View. The host sends an Action to Scene::update and executes window commands. The view! macro builds a Node tree from JSX-style markup.	Scene::view 接收 Model 和 View。宿主将 Action 交给 Scene::update，并执行窗口命令。view! 宏从 JSX 风格的标记构建 Node 树。	Scene::view erhält Model und View. Der Host übergibt Action an Scene::update und führt Fensterbefehle aus. Das Makro view! erzeugt aus JSX-Markup einen Node-Baum.	Scene::view recibe Model y View. El host entrega Action a Scene::update y ejecuta las órdenes de ventana. La macro view! construye un árbol de Node a partir de marcado de estilo JSX.
+Schedule job	Запланировать задачу	Schedule job	安排任务	Aufgabe planen	Programar tarea
+Select all	Выбрать всё	Select all	全选	Alles auswählen	Seleccionar todo
+Select an order	Выберите заказ	Select an order	选择订单	Auftrag auswählen	Seleccionar un pedido
+Select title	Заголовок Select	Select title	Select 标题	Select-Titel	Título de Select
+Switch shift	Сменить смену	Switch shift	切换班次	Schicht wechseln	Cambiar de turno
+Tab переключает элементы внутри сцены. F6 возвращает к настройкам.	Tab переводит фокус между элементами сцены. F6 возвращает к настройкам.	Tab moves focus between controls in the scene. F6 returns to the settings.	按 Tab 在场景控件间移动焦点，按 F6 返回设置。	Mit Tab wechseln Sie den Fokus in der Szene. Mit F6 kehren Sie zu den Einstellungen zurück.	Tab mueve el foco entre los controles de la escena. F6 vuelve a los ajustes.
+Text color	Цвет текста	Text color	文本颜色	Textfarbe	Color del texto
+The draft is ready for a second review.	Черновик готов к повторной проверке.	The draft is ready for a second review.	草稿已准备好进行第二轮评审。	Der Entwurf ist bereit für eine zweite Prüfung.	El borrador está listo para una segunda revisión.
+UI-тулкит	UI-тулкит	UI toolkit	UI 工具包	UI-Toolkit	Kit de UI
+Web host	Веб-хост	Web host	Web 宿主	Web-Host	Host web
+docs	docs	docs	文档	Doku	docs
+npm за семь дней	npm за семь дней	npm over seven days	npm 七天	npm in sieben Tagen	npm en siete días
+Авто	Авто	Auto	自动	Automatisch	Automático
+Анимации	Анимации	Animations	动画	Animationen	Animaciones
+Аргумент	Аргумент	Argument	参数	Argument	Argumento
+Архитектура	Архитектура	Architecture	架构	Architektur	Arquitectura
+Без иконки	Без иконки	No icon	无图标	Ohne Symbol	Sin icono
+Без отдельного счётчика	Без отдельного счётчика	No separate metric	无独立指标	Ohne eigene Kennzahl	Sin métrica propia
+Библиотека	Библиотека	Library	库	Bibliothek	Biblioteca
+Библиотеки	Библиотеки	Libraries	库	Bibliotheken	Bibliotecas
+Библиотеки и инструменты	Библиотеки и инструменты	Libraries and tools	库与工具	Bibliotheken und Werkzeuge	Bibliotecas y herramientas
+Библиотеки и модули	Библиотеки и модули	Libraries and modules	库与模块	Bibliotheken und Module	Bibliotecas y módulos
+Боковая панель движется вместе с содержимым и закрепляется у края видимой области.	Боковая панель прокручивается вместе с содержимым и закрепляется у края видимой области.	The sidebar scrolls with the content and sticks to the edge of the viewport.	侧边栏随内容滚动，并在到达视口边缘时固定。	Die Seitenleiste scrollt mit dem Inhalt und bleibt am Rand des sichtbaren Bereichs haften.	La barra lateral se desplaza con el contenido y queda fija en el borde del área visible.
+Быстрый старт	Быстрый старт	Quick start	快速入门	Schnellstart	Inicio rápido
+В Appearance выберите цвет фона, отступ или другое свойство и нажмите Apply. Reset appearance возвращает стиль из сцены. Правка действует в текущем окне и маршруте.	В Appearance выберите цвет фона, отступ или другое свойство и нажмите Apply. Reset appearance возвращает стиль из сцены. Правка действует в текущем окне и маршруте.	Choose a background color, padding or another property in Appearance and select Apply. Reset appearance restores the scene style. The edit applies to the current window and route.	在 Appearance 中选择背景颜色、内边距或其他属性，然后点击 Apply。Reset appearance 恢复场景样式。修改适用于当前窗口和路由。	Wählen Sie in Appearance eine Hintergrundfarbe, einen Innenabstand oder eine andere Eigenschaft und klicken Sie auf Apply. Reset appearance stellt den Stil der Szene wieder her. Die Änderung gilt für das aktuelle Fenster und die aktuelle Route.	Elige un color de fondo, un relleno u otra propiedad en Appearance y pulsa Apply. Reset appearance restaura el estilo de la escena. El cambio se aplica a la ventana y la ruta actuales.
+В Storybook ↗	В Storybook ↗	In Storybook ↗	在 Storybook 中打开 ↗	In Storybook öffnen ↗	Abrir en Storybook ↗
+В левом меню выберите компонент, библиотеку, экран или сценарий. Общие истории доступны в браузере и нативном каталоге.	В левом меню выберите компонент, библиотеку, экран или сценарий. Общие истории доступны в браузере и нативном каталоге.	Pick a component, library, screen or scenario from the sidebar. Shared stories appear in the browser and the native catalogue.	从侧栏选择组件、库、页面或场景。共享示例可在浏览器和原生目录中打开。	Wählen Sie in der Seitenleiste eine Komponente, Bibliothek, Ansicht oder ein Szenario. Gemeinsame Storys stehen im Browser und im nativen Katalog zur Verfügung.	Elige un componente, una biblioteca, una pantalla o un escenario en la barra lateral. Las historias compartidas aparecen en el navegador y en el catálogo nativo.
+Вариант	Вариант	Variant	变体	Variante	Variante
+Варианты и состояния	Варианты и состояния	Variants and states	变体与状态	Varianten und Zustände	Variantes y estados
+Введите название или ключевое слово.	Введите название или ключевое слово.	Enter a name or keyword.	输入名称或关键词。	Name oder Stichwort eingeben.	Escribe un nombre o una palabra clave.
+Ввод и действия	Ввод и действия	Input and actions	输入与操作	Eingaben und Aktionen	Entrada y acciones
+Ввод текста в превью	Ввод текста в превью	Text input in the preview	在预览中输入文本	Texteingabe in der Vorschau	Entrada de texto en la vista previa
+Веб	Веб	Web	Web	Web	Web
+Веб и статический экспорт	Веб и статический экспорт	Web and static export	Web 与静态导出	Web und statischer Export	Web y exportación estática
+Веб, выпуск и проверка	Веб, выпуск и проверка	Web, release, and verification	Web、发布与验证	Web, Release und Prüfung	Web, publicación y pruebas
+Вертикальная	Книжная	Portrait	竖屏	Hochformat	Vertical
+Взаимодействие	Взаимодействие	Interaction	交互	Interaktion	Interacción
+Виртуализированный список с данными FlashItem.	Виртуализированный список элементов FlashItem.	A virtualized list of FlashItem values.	由 FlashItem 数据项组成的虚拟列表。	Eine virtualisierte Liste mit FlashItem-Einträgen.	Lista virtualizada de elementos FlashItem.
+Внешние проекты	Внешние проекты	External projects	外部项目	Externe Projekte	Proyectos externos
+Внутренний мост системных служб Android	Внутренний мост системных служб Android	Internal bridge to Android system services	Android 系统服务内部桥接	Interne Anbindung an Android-Systemdienste	Puente interno con los servicios del sistema Android
+Возможности, которые стоит добавить для миграции приложений.	Возможности, которые стоит добавить для миграции приложений.	Capabilities worth adding to make more apps portable.	为了迁移更多应用而值得补充的功能。	Funktionen für die Migration weiterer Anwendungen.	Funciones que facilitarían la migración de más aplicaciones.
+Возобновляемые загрузки с проверкой целостности	Возобновляемые загрузки с проверкой целостности	Resumable downloads with integrity checks	支持断点续传和完整性校验的下载	Fortsetzbare Downloads mit Integritätsprüfung	Descargas reanudables con verificación de integridad
+Все	Все	All	全部	Alle	Todos
+Все библиотеки	Все библиотеки	All libraries	所有库	Alle Bibliotheken	Todas las bibliotecas
+Все записи	Все записи	All entries	全部条目	Alle Einträge	Todas las entradas
+Все компоненты	Все компоненты	All components	所有组件	Alle Komponenten	Todos los componentes
+Все модули	Все модули	All modules	所有模块	Alle Module	Todos los módulos
+Все руководства	Все руководства	All guides	所有指南	Alle Leitfäden	Todas las guías
+Все руководства по миграции	Все руководства по миграции	All migration guides	所有迁移指南	Alle Migrationsanleitungen	Todas las guías de migración
+Всплывающие слои	Всплывающие слои	Overlay layers	浮层	Overlay-Ebenen	Capas superpuestas
+Встроенная область перетаскивания окна для кастомной шапки.	Область для перетаскивания окна в пользовательском заголовке.	A draggable region for a custom window title bar.	自定义窗口标题栏中的拖动区域。	Ein Ziehbereich für eine benutzerdefinierte Fenstertitelleiste.	Área de arrastre para una barra de título de ventana personalizada.
+Встроить историю в документацию	Встроить историю в документацию	Embed a story in documentation	在文档中嵌入示例	Eine Story in die Doku einbetten	Insertar una historia en la documentación
+Вторичная	Вторичная	Secondary	次要	Sekundär	Secundaria
+Выберите исходный фреймворк или библиотеку. Начните с одного рабочего сценария и проверяйте его на целевых хостах.	Выберите исходный фреймворк или библиотеку. Начните с одного рабочего сценария и проверяйте его на целевых хостах.	Choose a framework or library. Start with one workflow and verify it on the target hosts.	选择源框架或库。从一个实际工作流程开始，并在目标宿主上验证。	Wählen Sie ein Framework oder eine Bibliothek. Beginnen Sie mit einem Ablauf und prüfen Sie ihn auf den Zielplattformen.	Elige un framework o una biblioteca. Empieza con un flujo y pruébalo en las plataformas de destino.
+Выберите свою экосистему и сравните, как ваш сценарий устроен в FFCrate.	Выберите свою экосистему и сравните, как ваш сценарий устроен в FFCrate.	Choose your ecosystem and see how your workflow maps to FFCrate.	选择您的生态系统，了解如何在 FFCrate 中实现相同的流程。	Wählen Sie Ihr Ökosystem und vergleichen Sie den Ablauf in FFCrate.	Elige tu ecosistema y compara cómo se realiza tu flujo en FFCrate.
+Выберите стек, с которого переносите приложение.	Выберите стек, с которого переносите приложение.	Choose the stack your app uses today.	选择应用目前使用的技术栈。	Wählen Sie den Stack Ihrer Anwendung.	Elige las tecnologías que usa tu aplicación.
+Выбирает закрытие, сворачивание или переключение максимизации.	Задаёт закрытие, сворачивание или переключение между обычным и развёрнутым окном.	Selects close, minimize, or toggle maximize.	指定关闭、最小化或切换最大化。	Wählt Schließen, Minimieren oder Maximierungswechsel.	Selecciona cerrar, minimizar o alternar la maximización.
+Выбор документов через системные диалоги. Фото на iOS открываются в PHPicker, на Android в системном Photo Picker с переходом к выбору файлов при необходимости.	Документы выбираются в системных диалогах. Для фотографий iOS использует PHPicker, а Android — системный Photo Picker с переходом к выбору файлов при необходимости.	Use system dialogs to choose documents. For photos, iOS uses PHPicker and Android uses the system Photo Picker, with a file picker fallback when needed.	使用系统对话框选择文档。iOS 通过 PHPicker 选择照片，Android 使用系统 Photo Picker，必要时可切换到文件选择器。	Dokumente werden über Systemdialoge ausgewählt. Für Fotos verwendet iOS PHPicker und Android den System-Photo-Picker. Bei Bedarf öffnet Android die Dateiauswahl.	Selecciona documentos con los diálogos del sistema. Para las fotos, iOS utiliza PHPicker y Android, el Photo Picker del sistema, con la opción de recurrir al selector de archivos cuando haga falta.
+Выбрана	Выбрана	Selected	已选中	Ausgewählt	Seleccionado
+Выбранные возможности, для которых пока нет сопоставимого пакета FFCrate.	Выбранные возможности, для которых пока нет сопоставимого пакета FFCrate.	Selected capabilities that do not yet have a matching FFCrate package.	FFCrate 尚无相应软件包的部分功能。	Ausgewählte Funktionen, für die es noch kein entsprechendes FFCrate-Paket gibt.	Funciones seleccionadas para las que aún no hay un paquete equivalente en FFCrate.
+Выбрать фреймворк	Выбрать фреймворк	Choose a framework	选择框架	Framework auswählen	Elegir un framework
+Выбрать экосистему	Выбрать экосистему	Choose an ecosystem	选择生态系统	Ökosystem auswählen	Elegir un ecosistema
+Выделить учётные данные в ⟦0⟧. Для desktop использовать Keychain и Credential Manager, для входа через веб — серверную сессию по возможности.	Хранить учётные данные в ⟦0⟧. В настольных приложениях использовать Keychain и Credential Manager, при входе через веб по возможности использовать серверную сессию.	Store credentials in ⟦0⟧. Use Keychain and Credential Manager on desktop. For web sign-in, use a server-side session where possible.	将凭据存放在 ⟦0⟧ 中。桌面端使用 Keychain 和 Credential Manager，Web 登录尽量使用服务端会话。	Speichern Sie Zugangsdaten in ⟦0⟧. Verwenden Sie auf dem Desktop Keychain und Credential Manager und bei der Webanmeldung möglichst eine serverseitige Sitzung.	Guarda las credenciales en ⟦0⟧. Usa Keychain y Credential Manager en escritorio y, cuando sea posible, una sesión del servidor para iniciar sesión en la web.
+Выполнение	Рантайм	Runtime	运行时	Laufzeit	Entorno de ejecución
+Выстраивает элементы по горизонтали и выравнивает их поперёк оси.	Выстраивает элементы по горизонтали и выравнивает их по поперечной оси.	Places items in a horizontal row and aligns them on the cross axis.	沿水平方向排列元素，并在交叉轴上对齐。	Ordnet Elemente horizontal an und richtet sie auf der Querachse aus.	Coloca los elementos en una fila horizontal y permite alinearlos en el eje transversal.
+Главная	Главная	Home	首页	Startseite	Inicio
+Горизонтальная	Альбомная	Landscape	横屏	Querformat	Horizontal
+Готово	Готово	Done	完成	Fertig	Listo
+Графика и анимация	Графика и анимация	Graphics and animation	图形与动画	Grafik und Animation	Gráficos y animación
+Группа	Группа	Group	分组	Gruppe	Grupo
+Группирует поля и отправляет введённые данные одной командой.	Группирует поля и отправляет введённые данные одной командой.	Groups fields and submits their values in a single action.	将字段分组，并通过一次操作提交输入值。	Gruppiert Felder und übermittelt ihre Werte mit einer einzigen Aktion.	Agrupa los campos y envía sus valores en una sola acción.
+Данные	Данные	Data	数据	Daten	Datos
+Данные и сеть	Данные и сеть	Data and networking	数据与网络	Daten und Netzwerk	Datos y redes
+Данные и формы	Данные и формы	Data and forms	数据与表单	Daten und Formulare	Datos y formularios
+Данные и хост	Данные и хост	Data and host	数据与宿主	Daten und Host	Datos y anfitrión
+Дата	Дата	Date	日期	Datum	Fecha
+Движение и жесты	Движение и жесты	Motion and gestures	动效与手势	Animation und Gesten	Animación y gestos
+Двухпозиционный переключатель настройки.	Переключатель, который включает и выключает настройку.	A switch for turning a setting on or off.	用于开启或关闭设置的开关。	Ein Schalter zum Ein- und Ausschalten einer Einstellung.	Interruptor para activar o desactivar una opción.
+Действий: ⟦0⟧	Действий: ⟦0⟧	Actions: ⟦0⟧	操作次数：⟦0⟧	Aktionen: ⟦0⟧	Acciones: ⟦0⟧
+Декларативный стиль	Декларативный стиль	Declarative style	声明式写法	Deklarativer Stil	Estilo declarativo
+Демонстрационные состояния установщиков FFCrate на macOS	Экраны установщиков FFCrate на macOS	FFCrate installer screens on macOS	FFCrate 在 macOS 上的安装界面	FFCrate-Installationsansichten unter macOS	Pantallas del instalador de FFCrate en macOS
+Детерминированные тесты сцен, ввода и дерева доступности	Детерминированные тесты сцен, ввода и дерева доступности	Deterministic tests for scenes, input, and the accessibility tree	场景、输入和无障碍树的确定性测试	Deterministische Tests für Szenen, Eingaben und den Barrierefreiheitsbaum	Pruebas deterministas de escenas, entradas y del árbol de accesibilidad
+Для первого релиза измеряем холодное открытие, чтение во время записи и время подтверждённого сохранения. Проверяем восстановление после прерывания записи и обновления приложения. В браузере проверяем закрытие вкладки, транзакции и ошибки квоты. ⟦0⟧ · ⟦1⟧	Для первого релиза измеряем время холодного запуска, чтения во время записи и подтверждения сохранения. Проверяем восстановление после прерывания записи и обновления приложения. В браузере проверяем транзакции, закрытие вкладки и превышение квоты. ⟦0⟧ · ⟦1⟧	For the first release, measure cold-open time, reads during writes, and time to confirmed persistence. Test recovery after interrupted writes and app updates. On the web, test transactions, closing the tab, and quota errors. ⟦0⟧ · ⟦1⟧	首个版本测量冷启动打开、写入期间读取以及确认保存所需的时间，并验证写入中断或应用更新后的恢复。浏览器端测试事务、关闭标签页和配额错误。⟦0⟧ · ⟦1⟧	Für das erste Release messen wir Kaltstart, Lesezugriffe während eines Schreibvorgangs und die Zeit bis zur Speicherbestätigung. Wir prüfen die Wiederherstellung nach Schreibabbrüchen und App-Updates. Im Browser prüfen wir Transaktionen, das Schließen von Tabs und Quotenfehler. ⟦0⟧ · ⟦1⟧	Para la primera versión, medimos la apertura en frío, la lectura durante una escritura y el tiempo hasta la confirmación del guardado. Probamos la recuperación tras escrituras interrumpidas y actualizaciones. En el navegador comprobamos transacciones, cierre de pestañas y errores de cuota. ⟦0⟧ · ⟦1⟧
+Документация	Документация	Documentation	文档	Dokumentation	Documentación
+Документация FFCrate	Документация FFCrate	FFCrate documentation	FFCrate 文档	FFCrate-Dokumentation	Documentación de FFCrate
+Документация исходного фреймворка ↗	Документация исходного фреймворка ↗	Source framework documentation ↗	原框架文档 ↗	Dokumentation des Quellframeworks ↗	Documentación del framework original ↗
+Документация исходной библиотеки ↗	Документация исходной библиотеки ↗	Source library documentation ↗	原库文档 ↗	Dokumentation der Quellbibliothek ↗	Documentación de la biblioteca original ↗
+Документация проекта	Документация	Project documentation	项目文档	Projektdokumentation	Documentación del proyecto
+Документация проекта ↗	Документация проекта ↗	Project documentation ↗	项目文档 ↗	Projektdokumentation ↗	Documentación del proyecto ↗
+Документация, библиотеки и компоненты FFCrate.	Документация, библиотеки и компоненты FFCrate.	Documentation, libraries, and components for FFCrate.	FFCrate 的文档、库和组件。	Dokumentation, Bibliotheken und Komponenten für FFCrate.	Documentación, bibliotecas y componentes de FFCrate.
+Документы и Markdown	Документы и Markdown	Documents and Markdown	文档与 Markdown	Dokumente und Markdown	Documentos y Markdown
+Другие сценарии	Способы применения	Usage patterns	使用场景	Anwendungsfälle	Casos de uso
+Другие экосистемы	Другие экосистемы	Other ecosystems	其他生态系统	Weitere Ökosysteme	Otros ecosistemas
+Если действие недоступно, оставьте подпись видимой и задайте ⟦0⟧. В обработчике группы ориентируйтесь на ⟦1⟧.	Если действие недоступно, оставьте подпись видимой и задайте ⟦0⟧. В обработчике группы используйте ⟦1⟧.	If an action is unavailable, keep the label visible and set ⟦0⟧. In the group handler, use ⟦1⟧ to identify the action.	操作不可用时，保留标签并设置 ⟦0⟧。在组的事件处理器中使用 ⟦1⟧ 识别操作。	Wenn eine Aktion nicht verfügbar ist, lassen Sie die Beschriftung sichtbar und setzen Sie ⟦0⟧. Verwenden Sie im Gruppen-Handler ⟦1⟧, um die Aktion zu bestimmen.	Si una acción no está disponible, deja visible la etiqueta y establece ⟦0⟧. Usa ⟦1⟧ en el manejador del grupo para identificar la acción.
+Жесты	Жесты	Gestures	手势	Gesten	Gestos
+Живой пример	Интерактивный пример	Interactive example	交互示例	Interaktives Beispiel	Ejemplo interactivo
+Заглушка под размер содержимого на время загрузки.	Занимает место будущего содержимого, пока оно загружается.	Reserves the space of content while it loads.	在内容加载时预留其布局空间。	Reserviert den Platz für Inhalte, während sie geladen werden.	Reserva espacio para el contenido mientras se carga.
+Загружаемая сцена Storybook для Fast Refresh	Загружаемая сцена Storybook для Fast Refresh	Loadable Storybook scene for Fast Refresh	可加载的 Storybook 场景，用于 Fast Refresh	Ladbare Storybook-Szene für Fast Refresh	Escena cargable de Storybook para Fast Refresh
+Загружается	Загрузка	Loading	加载中	Wird geladen	Cargando
+Загружается Rust/Wasm…	Загрузка Rust/Wasm…	Loading Rust/Wasm…	正在加载 Rust/Wasm…	Rust/Wasm wird geladen…	Cargando Rust/Wasm…
+Загрузите ⟦0⟧ для окна и ключа Select. В ⟦1⟧ передайте событие в ⟦2⟧ вместе с очередью команд и сохраните изменённое состояние. Читайте ⟦3⟧ для фильтрации списка или сохранения формы.	Загрузите ⟦0⟧ по окну и ключу Select. В ⟦1⟧ передайте событие и очередь команд в ⟦2⟧, затем сохраните новое состояние. Используйте ⟦3⟧ для фильтрации списка или сохранения формы.	Load ⟦0⟧ using the window and Select keys. In ⟦1⟧, pass the event and command queue to ⟦2⟧ and save the new state. Read ⟦3⟧ to filter the list or save the form.	根据窗口和 Select 的键加载 ⟦0⟧。在 ⟦1⟧ 中将事件和命令队列传给 ⟦2⟧，再保存新状态。读取 ⟦3⟧，用于筛选列表或保存表单。	Laden Sie ⟦0⟧ anhand des Fensters und des Select-Schlüssels. Übergeben Sie in ⟦1⟧ Ereignis und Befehlswarteschlange an ⟦2⟧ und speichern Sie den neuen Zustand. Lesen Sie ⟦3⟧ zum Filtern der Liste oder Speichern des Formulars.	Carga ⟦0⟧ con las claves de la ventana y Select. En ⟦1⟧, envía el evento y la cola de comandos a ⟦2⟧ y guarda el estado nuevo. Consulta ⟦3⟧ para filtrar la lista o guardar el formulario.
+Загрузки npm за семь дней	Загрузки npm за семь дней	npm downloads over seven days	npm 七天下载量	npm-Downloads in sieben Tagen	Descargas de npm en siete días
+Задайте ⟦0⟧ прокручиваемой части колонки, чтобы она заняла место после шапки и подвала. В колонке ⟦1⟧ управляет горизонтальным выравниванием.	Задайте ⟦0⟧ прокручиваемой части колонки, чтобы она заняла свободное место между верхней и нижней панелями. В колонке ⟦1⟧ управляет горизонтальным выравниванием.	Apply ⟦0⟧ to the scrollable part of the column so it fills the space between the header and footer. Within a column, ⟦1⟧ controls horizontal alignment.	给列中可滚动的区域设置 ⟦0⟧，让它占满顶部和底部之间的剩余空间。在列布局中，⟦1⟧ 控制水平对齐。	Weisen Sie dem scrollbaren Teil der Spalte ⟦0⟧ zu, damit er den Platz zwischen Kopf- und Fußbereich ausfüllt. In Spalten legt ⟦1⟧ die horizontale Ausrichtung fest.	Aplica ⟦0⟧ a la zona desplazable de la columna para rellenar el espacio entre el encabezado y el pie. En una columna, ⟦1⟧ controla la alineación horizontal.
+Закрыть	Закрыть	Close	关闭	Schließen	Cerrar
+Закрыть поиск	Закрыть поиск	Close search	关闭搜索	Suche schließen	Cerrar búsqueda
+Запись ⟦0⟧	Запись ⟦0⟧	Record ⟦0⟧	记录 ⟦0⟧	Eintrag ⟦0⟧	Registro ⟦0⟧
+Запуск	Запуск	Run	运行	Ausführen	Ejecución
+Запустить пример →	Запустить пример →	Run the example →	运行示例 →	Beispiel ausführen →	Ejecutar el ejemplo →
+Защищённые секреты	Защищённое хранение секретов	Secure secret storage	安全存储机密数据	Sichere Speicherung vertraulicher Daten	Almacenamiento seguro de secretos
+Звёзды GitHub	Звёзды GitHub	GitHub stars	GitHub 星标	GitHub-Sterne	Estrellas de GitHub
+Звёзды GitHub и загрузки npm за семь дней ранжируются отдельно. Записи без отдельного счётчика идут далее по алфавиту.	Звёзды GitHub и загрузки npm за семь дней ранжируются отдельно. Записи без отдельного счётчика идут далее по алфавиту.	GitHub stars and seven-day npm downloads have separate rankings. Entries without a separate metric follow in alphabetical order.	GitHub 星标和 npm 七天下载量分别排序。无独立指标的条目随后按字母排序。	GitHub-Sterne und npm-Downloads in sieben Tagen werden getrennt sortiert. Einträge ohne eigene Kennzahl folgen alphabetisch.	Las estrellas de GitHub y las descargas de npm en siete días se ordenan por separado. Las entradas sin métrica propia van después, en orden alfabético.
+Изменить стиль компонента	Изменить стиль компонента	Edit a component style	编辑组件样式	Komponentenstil bearbeiten	Editar el estilo de un componente
+Изображение из ресурса с режимом подгонки и обрезкой.	Изображение из ресурса с настройкой вписывания и обрезки.	Displays an image resource with fit and crop settings.	显示图像资源，支持适配和裁剪。	Zeigt eine Bildressource mit Anpassungs- und Zuschnittoptionen an.	Muestra un recurso de imagen con opciones de ajuste y recorte.
+Иконки и Icon Studio	Иконки и Icon Studio	Icons and Icon Studio	图标与 Icon Studio	Symbole und Icon Studio	Iconos e Icon Studio
+Иконки и клавиатура	Иконки и клавиатура	Icons and keyboard access	图标与键盘操作	Symbole und Tastaturbedienung	Iconos y uso del teclado
+Иллюстрация общего ядра, компонентов и трёх окон	Схема общего ядра с компонентами в трёх окнах	Shared core and components shown in three windows	共享核心与组件在三个窗口中的示意图	Gemeinsamer Kern und Komponenten in drei Fenstern	Núcleo compartido y componentes en tres ventanas
+Импорт и экспорт текста через RichDocument.	Импорт и экспорт Markdown через RichDocument.	Imports and exports Markdown through RichDocument.	通过 RichDocument 导入和导出 Markdown。	Importiert und exportiert Markdown über RichDocument.	Importa y exporta Markdown mediante RichDocument.
+Имя системного пункта и окно для его содержимого.	Задаёт имя системного значка и окно, которое он открывает.	Sets the system icon name and the window it opens.	指定系统图标的名称及其打开的窗口。	Legt den Namen des Systemsymbols und das zugehörige Fenster fest.	Define el nombre del icono del sistema y la ventana que abre.
+Инвентаризация	Исходное поведение	Record the original behavior	记录原有行为	Ursprüngliches Verhalten erfassen	Anota el comportamiento original
+Инструмент	Инструмент	Tool	工具	Werkzeug	Herramienta
+Инструменты	Инструменты	Tools	工具	Werkzeuge	Herramientas
+Инструменты, SDK и API	Инструменты, SDK и API	Tools, SDKs and APIs	工具、SDK 与 API	Werkzeuge, SDKs und APIs	Herramientas, SDK y API
+Интерфейс	Интерфейс	Interface	界面	Benutzeroberfläche	Interfaz
+Интерфейсы	Интерфейсы	User interfaces	用户界面	Benutzeroberflächen	Interfaces
+Интерфейсы ⟦0⟧на Rust	Интерфейсы ⟦0⟧на Rust	User interfaces ⟦0⟧in Rust	使用 Rust ⟦0⟧构建用户界面	Benutzeroberflächen ⟦0⟧in Rust	Interfaces ⟦0⟧en Rust
+Использование	Использование	Usage	用法	Verwendung	Uso
+Используйте ⟦0⟧ между двумя элементами Row или ⟦1⟧ внутри Column. ⟦2⟧ удобен, если расстояние одинаковое для всей группы.	Задайте ⟦0⟧ между элементами Row или ⟦1⟧ внутри Column. Если промежутки одинаковы для всей группы, используйте ⟦2⟧.	Use ⟦0⟧ between two Row items or ⟦1⟧ inside a Column. Use ⟦2⟧ when the whole group uses uniform spacing.	在两个 Row 元素之间使用 ⟦0⟧，或在 Column 内使用 ⟦1⟧。整组间距一致时使用 ⟦2⟧。	Verwenden Sie ⟦0⟧ zwischen zwei Elementen in Row oder ⟦1⟧ in Column. Für einheitliche Abstände in der gesamten Gruppe verwenden Sie ⟦2⟧.	Usa ⟦0⟧ entre dos elementos de Row o ⟦1⟧ dentro de Column. Usa ⟦2⟧ cuando toda la agrupación tenga la misma separación.
+Истории и запуск Storybook	Истории и запуск Storybook	Storybook stories and setup	Storybook 示例与设置	Storybook-Beispiele und Einrichtung	Historias y configuración de Storybook
+Источник показателя ↗	Источник показателя ↗	Metric source ↗	指标来源 ↗	Datenquelle ↗	Fuente del indicador ↗
+К началу	К началу страницы	Back to top	返回页首	Nach oben	Volver arriba
+К содержимому	К содержимому	Skip to content	跳转到正文	Zum Inhalt springen	Ir al contenido
+Как на сайте	Как на сайте	Same as site	跟随网站	Wie auf der Website	Como en el sitio
+Как проверить	Проверка результата	Verify the result	验证结果	Ergebnis prüfen	Comprueba el resultado
+Как устроить репозиторий FFCrate и где хранить экраны, состояние и платформенный код.	Как устроить репозиторий FFCrate и где хранить экраны, состояние и платформенный код.	How to organize an FFCrate repository and where to put screens, state, and platform code.	如何组织 FFCrate 代码库，以及在哪里放置页面、状态和平台代码。	So organisieren Sie ein FFCrate-Repository und legen Ansichten, Zustand und plattformspezifischen Code ab.	Cómo organizar un repositorio de FFCrate y dónde guardar pantallas, estado y código de plataforma.
+Кандидаты на реализацию	Кандидаты на реализацию	Implementation candidates	待实现的功能	Kandidaten für die Umsetzung	Candidatos para implementación
+Карта экосистемы	Карта экосистемы	Ecosystem map	生态系统图谱	Ökosystemübersicht	Mapa del ecosistema
+Кастомизация выбора	Настройка Select	Customizing Select	自定义 Select	Select anpassen	Personalizar Select
+Кастомное меню с вложенными действиями и удержанием подменю при диагональном движении.	Контекстное меню с вложенными действиями. Подменю остаётся открытым, пока указатель движется к нему по диагонали.	A context menu with nested actions. A submenu stays open as the pointer moves diagonally toward it.	支持嵌套操作的上下文菜单。指针沿对角线移向子菜单时，子菜单保持打开。	Ein Kontextmenü mit verschachtelten Aktionen. Das Untermenü bleibt geöffnet, während sich der Zeiger diagonal darauf zubewegt.	Menú contextual con acciones anidadas. El submenú permanece abierto al mover el puntero en diagonal hacia él.
+Кастомный Select, выбор и поиск.	Настраиваемый Select с поиском.	Customizable Select with search.	带搜索功能的可自定义 Select。	Anpassbares Select mit Suche.	Select personalizable con búsqueda.
+Каталог модулей	Каталог модулей	Module catalog	模块目录	Modulkatalog	Catálogo de módulos
+Каталоги приложения с альбомами и страницами. Apple Photos и Android MediaStore поддерживают запрос доступа, списки ресурсов, сохранение и экспорт. Feature	Каталоги приложения с альбомами и страницами. Apple Photos и Android MediaStore поддерживают запрос доступа, выборку ресурсов, сохранение и экспорт. Фича	App directories with albums and pages. Apple Photos and Android MediaStore support access requests, paging through assets, saving, and exporting. The feature	应用目录包含相册和分页。Apple Photos 和 Android MediaStore 支持请求权限、分页查询资源、保存和导出。功能	App-Verzeichnisse mit Alben und Seiten. Apple Photos und Android MediaStore unterstützen Zugriffsanfragen, seitenweise Ressourcenlisten, Speichern und Export. Das Feature	Directorios de la aplicación con álbumes y páginas. Apple Photos y Android MediaStore admiten solicitudes de acceso, listas paginadas de recursos, guardado y exportación. La característica
+Категории библиотек	Категории библиотек	Library categories	库类别	Bibliothekskategorien	Categorías de bibliotecas
+Кеш файлов и фотографий	Кеш файлов и фотографий	File and photo cache	文件与照片缓存	Datei- und Fotocache	Caché de archivos y fotos
+Кеш фотографий и файлов	Кеш фотографий и файлов	Photo and file cache	照片与文件缓存	Foto- und Dateicache	Caché de fotos y archivos
+Кнопка действия с вариантами оформления, индикатором загрузки и увеличенной областью нажатия.	Кнопка действия с вариантами оформления, индикатором загрузки и увеличенной областью нажатия.	An action button with style variants, a loading indicator, and an expanded touch target.	操作按钮，支持样式变体、加载指示和更大的触控区域。	Eine Aktionsschaltfläche mit Gestaltungsvarianten, Ladeanzeige und vergrößertem Berührungsbereich.	Botón de acción con variantes de estilo, indicador de carga y un área táctil ampliada.
+Кнопки, поля, переключатели, прогресс и настраиваемый Select из общей палитры.	Кнопки, поля, переключатели, индикатор прогресса и Select с общей палитрой.	Buttons, fields, switches, a progress indicator, and a customizable Select use a shared palette.	按钮、字段、开关、进度指示器和可自定义的 Select 共用一套色板。	Schaltflächen, Felder, Schalter, eine Fortschrittsanzeige und ein anpassbares Select nutzen dieselbe Farbpalette.	Botones, campos, interruptores, un indicador de progreso y un Select personalizable comparten la misma paleta.
+Комментарий	Комментарий	Comment	备注	Kommentar	Comentario
+Компактная группа соседних клавиш с независимыми действиями.	Располагает несколько самостоятельных кнопок в компактной группе.	Groups adjacent buttons while keeping their actions independent.	将相邻按钮组成一组，每个按钮保留独立操作。	Gruppiert benachbarte Schaltflächen mit eigenständigen Aktionen.	Agrupa botones contiguos, cada uno con su propia acción.
+Компонент	Компонент	Component	组件	Komponente	Componente
+Компонент, библиотека или метод…	Компонент, библиотека или метод…	Component, library, or method…	组件、库或方法…	Komponente, Bibliothek oder Methode…	Componente, biblioteca o método…
+Компоненты	Компоненты	Components	组件	Komponenten	Componentes
+Контекст, сервисы и хранилища	Контекст, сервисы и хранилища	Context, services and stores	上下文、服务与数据源	Kontext, Dienste und Stores	Contexto, servicios y almacenes
+Круглый индикатор выбора одного варианта.	Круглая кнопка для выбора одного варианта.	A radio control for selecting a single option.	用于选择单个选项的单选按钮。	Ein Optionsfeld zur Auswahl genau einer Option.	Botón de opción para seleccionar una sola alternativa.
+Линия 03 работает	Линия 03 работает	Line 03 is running	产线 03 正在运行	Linie 03 läuft	La línea 03 está en marcha
+Линия ⟦0⟧	Линия ⟦0⟧	Line ⟦0⟧	产线 ⟦0⟧	Linie ⟦0⟧	Línea ⟦0⟧
+Локали, каталоги сообщений и форматирование	Локали, каталоги сообщений и форматирование	Locales, message catalogs, and formatting	语言区域、消息目录与格式化	Locales, Meldungskataloge und Formatierung	Configuraciones regionales, catálogos de mensajes y formato
+Локальное подключение	Локальное подключение	Local connection	本地连接	Lokale Verbindung	Conexión local
+Локальные журналы и отчёты о завершении приложения	Локальные журналы и отчёты о завершении приложения	Local logs and application exit reports	本地日志与应用退出报告	Lokale Protokolle und Berichte zum Beenden der Anwendung	Registros locales e informes de cierre de la aplicación
+Лёгкая панель, привязанная к ключу элемента.	Всплывающая панель, привязанная к элементу по его ключу.	A lightweight popup anchored to an element key.	通过元素键定位的轻量浮层。	Ein einfaches Popup, das an den Schlüssel eines Elements gebunden ist.	Panel emergente ligero anclado a un elemento por su clave.
+Макросы разметки	Макросы разметки	Markup macros	标记宏	Markup-Makros	Macros de marcado
+Масштаб	Масштаб	Zoom	缩放	Zoom	Escala
+Медиатека и альбомы	Медиатека и альбомы	Media library and albums	媒体库与相册	Mediathek und Alben	Biblioteca multimedia y álbumes
+Меню	Меню	Menu	菜单	Menü	Menú
+Меняет активный экран внутри общей оболочки, сохраняя состояние и хуки оболочки.	Заменяет дочерний экран, сохраняя состояние и хуки общей раскладки.	Swaps the child screen while preserving the shared layout and its hooks.	切换子页面，同时保留共享布局的状态及其 Hook。	Wechselt die untergeordnete Ansicht und erhält Zustand und Hooks des gemeinsamen Layouts.	Cambia la pantalla hija y conserva el estado y los hooks del diseño compartido.
+Метод	Метод	Method	方法	Methode	Método
+Метрики окна	Метрики окна	Window measurements	窗口测量	Fenstermesswerte	Medidas de la ventana
+Миграция	Миграция	Migration	迁移	Migration	Migración
+Миграция библиотек	Миграция библиотек	Library migration	库迁移	Bibliotheksmigration	Migración de bibliotecas
+Миграция библиотеки	Миграция библиотеки	Migrate a library	迁移库	Bibliothek migrieren	Migrar una biblioteca
+Миграция на FFCrate	Миграция на FFCrate	Migrate to FFCrate	迁移到 FFCrate	Migration zu FFCrate	Migrar a FFCrate
+Миграция с React	Миграция с React	Migrating from React	从 React 迁移	Migration von React	Migración desde React
+Миграция фреймворка	Миграция фреймворка	Migrate a framework	迁移框架	Framework migrieren	Migrar un framework
+Многострочный ввод. На desktop также принимает RichDocument.	Многострочный ввод. В настольных приложениях поддерживает RichDocument.	Multiline input. Desktop hosts also support RichDocument.	多行输入。桌面宿主也支持 RichDocument。	Mehrzeilige Eingabe. Desktop-Hosts unterstützen außerdem RichDocument.	Entrada de varias líneas. Los hosts de escritorio también admiten RichDocument.
+Модальное окно с изоляцией фокуса и возвратом к кнопке.	Модальное окно удерживает фокус и возвращает его к кнопке при закрытии.	A modal dialog that traps focus and restores it to the trigger on close.	将焦点限制在模态对话框内，并在关闭时还给触发控件。	Ein modaler Dialog, der den Fokus hält und beim Schließen an den Auslöser zurückgibt.	Diálogo modal que mantiene el foco y lo devuelve al control que lo abrió.
+Можно перенести	Можно перенести	Supported workflow	可迁移	Übertragbarer Ablauf	Flujo compatible
+Монтирует узел в дереве или в отдельном слое.	Монтирует узел в дереве или в отдельном слое.	Mounts a node in the tree or in a separate layer.	在组件树或独立浮层中挂载节点。	Hängt einen Knoten im Baum oder in einer separaten Ebene ein.	Monta un nodo en el árbol o en una capa independiente.
+На всю ширину	На всю ширину	Full width	占满宽度	Volle Breite	Ancho completo
+На этой странице	На этой странице	On this page	本页内容	Auf dieser Seite	En esta página
+Набросок iOS и Android	Макет iOS и Android	iOS and Android mockup	iOS 与 Android 界面草图	Entwurf für iOS und Android	Boceto para iOS y Android
+Навигация	Навигация	Navigation	导航	Navigation	Navegación
+Навигация и deep links	Навигация и deep links	Navigation and deep links	导航与深层链接	Navigation und Deep Links	Navegación y enlaces profundos
+Нажатий: ⟦0⟧	Нажатий: ⟦0⟧	Clicks: ⟦0⟧	点击次数：⟦0⟧	Klicks: ⟦0⟧	Clics: ⟦0⟧
+Найдите замену маршрутизатору, хранилищу, жестам и другим модулям.	Найдите замену маршрутизатору, хранилищу, жестам и другим модулям.	Find counterparts for routing, storage, gestures, and other features.	查找路由、存储、手势及其他功能的替代方案。	Finden Sie Entsprechungen für Routing, Speicher, Gesten und weitere Funktionen.	Encuentra alternativas para el enrutamiento, los datos, los gestos y otras funciones.
+Найдите знакомый пакет по названию или выберите раздел по задаче.	Найдите знакомый пакет по названию или выберите раздел по задаче.	Search by package name or browse by task.	按包名搜索，或按任务浏览。	Suchen Sie nach einem Paketnamen oder nach einer Aufgabe.	Busca por nombre de paquete o por tarea.
+Найти библиотеку	Найти библиотеку	Find a library	查找库	Bibliothek finden	Buscar una biblioteca
+Найти пакет	Найти пакет	Find a package	查找包	Paket suchen	Buscar un paquete
+Настройки примера	Настройки примера	Example settings	示例设置	Beispieleinstellungen	Ajustes del ejemplo
+Нативное приложение Storybook для desktop	Нативное приложение Storybook для ПК	Native desktop Storybook app	原生桌面 Storybook 应用	Native Storybook-Desktop-App	Aplicación nativa de Storybook para escritorio
+Нативное редактирование форматированного документа с inline-объектами.	Нативное редактирование форматированного текста со встроенными объектами.	Native editing for formatted documents with inline objects.	原生编辑包含行内对象的富文本文档。	Native Bearbeitung formatierter Dokumente mit eingebetteten Inline-Objekten.	Edición nativa de documentos con formato y objetos en línea.
+Нативный Storybook для iOS и Android	Нативный Storybook для iOS и Android	Native Storybook for iOS and Android	iOS 和 Android 原生 Storybook	Nativer Storybook für iOS und Android	Storybook nativo para iOS y Android
+Нативный стек	Нативный стек	Native stack	原生技术栈	Nativer Stack	Pila nativa
+Низкоуровневая область нажатия с собственным содержимым.	Область нажатия с произвольным содержимым.	A low-level press target with custom content.	用于自定义内容的底层按压区域。	Eine einfache interaktive Fläche mit frei wählbarem Inhalt.	Superficie de pulsación de bajo nivel con contenido personalizado.
+Ничего не найдено	Ничего не найдено	No results	未找到结果	Keine Treffer	Sin resultados
+Нужен адаптер	Нужен адаптер	Adapter needed	需要适配器	Adapter erforderlich	Requiere adaptador
+Нужно добавить	Нужно добавить	Capability missing	缺少功能	Funktion fehlt	Función pendiente
+Обзор	Обзор	Overview	概览	Übersicht	Vista general
+Обзор миграции	Обзор миграции	Migration overview	迁移概览	Migrationsübersicht	Resumen de migración
+Обновления OTA	Обновления OTA	OTA updates	OTA 更新	OTA-Updates	Actualizaciones OTA
+Общий протокол воспроизведения аудио и видео	Общий протокол воспроизведения аудио и видео	Shared audio and video playback protocol	音频与视频共用的播放协议	Gemeinsames Protokoll für Audio- und Videowiedergabe	Protocolo compartido de reproducción de audio y vídeo
+Общий хост для Popup, Popover, Tooltip и Dialog с переносом смонтированных узлов.	Общий хост для Popup, Popover, Tooltip и Dialog с переносом смонтированных узлов.	A shared host for Popup, Popover, Tooltip, and Dialog that can move mounted nodes.	为 Popup、Popover、Tooltip 和 Dialog 提供共享宿主，可移动已挂载的节点。	Ein gemeinsamer Host für Popup, Popover, Tooltip und Dialog mit verschiebbaren eingehängten Knoten.	Host compartido para Popup, Popover, Tooltip y Dialog que permite mover nodos montados.
+Обычный или смешанный выбор с состоянием CheckState.	Флажок с отмеченным, снятым или смешанным состоянием CheckState.	A checkbox with checked, unchecked, and mixed CheckState values.	复选框通过 CheckState 支持选中、未选中和混合状态。	Ein Kontrollkästchen mit aktiviertem, deaktiviertem oder gemischtem CheckState.	Casilla con estados CheckState marcado, desmarcado y mixto.
+Обязателен	Обязателен	Required	必填	Erforderlich	Obligatorio
+Обязательное поле	Обязательное поле	Required field	必填字段	Pflichtfeld	Campo obligatorio
+Ограничения	Ограничения	Limits	限制	Grenzen	Límites
+Одиночный и множественный выбор, поиск, группы и произвольное оформление строк и поля.	Одиночный и множественный выбор с поиском, группировкой и настройкой поля и вариантов.	Single or multiple selection with search, groups, and custom options and trigger content.	支持单选、多选、搜索、分组，以及自定义选项和触发控件。	Einzel- oder Mehrfachauswahl mit Suche, Gruppen und anpassbaren Optionen und Auslösern.	Selección única o múltiple con búsqueda, grupos, opciones y un control de apertura personalizable.
+Одно дерево компонентов и одна модель событий для нативного Canvas и браузера.	Одна модель компонентов и событий для нативного Canvas и браузера.	One component tree and event model for native Canvas and the browser.	原生 Canvas 和浏览器共用组件树和事件模型。	Ein gemeinsamer Komponentenbaum und ein Ereignismodell für den nativen Canvas und den Browser.	Un único árbol de componentes y modelo de eventos para Canvas nativo y el navegador.
+Однострочный ввод и событие изменения.	Однострочное поле с событием изменения значения.	Single-line input with a change event.	单行输入框，可发出值变更事件。	Einzeilige Eingabe mit Änderungsereignis.	Campo de una sola línea con un evento de cambio.
+Окна и система	Окна и система	Windows and system	窗口与系统	Fenster und System	Ventanas y sistema
+Окно видимых строк с собственным содержимым и фиксированной высотой.	Отображает только видимые строки с заданной высотой и произвольным содержимым.	Renders only the visible rows, with a fixed row height and custom content.	仅渲染可见行，支持固定行高和自定义内容。	Rendert nur sichtbare Zeilen mit fester Zeilenhöhe und frei wählbarem Inhalt.	Renderiza las filas visibles con una altura fija y contenido personalizable.
+Описание примера	Документация к примеру	Example reference	示例参考	Referenz zum Beispiel	Referencia del ejemplo
+Описывайте компоненты один раз и запускайте их на macOS, Windows и в браузере.	Описывайте компоненты один раз и запускайте их на macOS, Windows и в браузере.	Write components once and run them on macOS, Windows, and the web.	组件只需编写一次，即可在 macOS、Windows 和浏览器中运行。	Schreiben Sie Komponenten einmal und verwenden Sie sie unter macOS, Windows und im Browser.	Escribe los componentes una vez y ejecútalos en macOS, Windows y el navegador.
+Организация проекта	Организация проекта	Project structure	项目结构	Projektstruktur	Estructura del proyecto
+Ориентация	Ориентация	Orientation	方向	Ausrichtung	Orientación
+Основа	Основа	Foundation	基础	Grundlagen	Fundamentos
+Основная	Основная	Primary	主要	Primär	Principal
+От команды Cargo до своего компонента.	От команды Cargo до своего компонента.	From a Cargo command to your own component.	从运行 Cargo 命令到编写自己的组件。	Vom Cargo-Befehl zur eigenen Komponente.	Desde el comando de Cargo hasta tu propio componente.
+Отключена	Отключена	Disabled	禁用	Deaktiviert	Desactivado
+Откройте Counter и нажмите Inspect. В Components выберите CounterView, а в Profiler запишите изменение после нажатия.	Откройте Counter и нажмите Inspect. В Components выберите CounterView, а в Profiler запишите изменение после нажатия.	Open Counter and choose Inspect. Select CounterView in Components and record the next change in Profiler.	打开 Counter 并点击 Inspect。在 Components 中选择 CounterView，然后在 Profiler 中记录下一次变更。	Öffnen Sie Counter und wählen Sie Inspect. Wählen Sie CounterView in Components und zeichnen Sie die nächste Änderung in Profiler auf.	Abre Counter y pulsa Inspect. Selecciona CounterView en Components y registra el siguiente cambio en Profiler.
+Откройте компактный Canvas по адресу embed. В меню профиля доступны Web, iOS, Android, macOS и Windows.	Откройте компактный Canvas по адресу embed. В меню профиля доступны Web, iOS, Android, macOS и Windows.	Open the compact Canvas at the embed URL. The profile menu offers Web, iOS, Android, macOS and Windows.	通过 embed 地址打开紧凑的 Canvas。设备菜单提供 Web、iOS、Android、macOS 和 Windows。	Öffnen Sie die kompakte Canvas-Ansicht über die Embed-URL. Die Profilauswahl bietet Web, iOS, Android, macOS und Windows.	Abre el Canvas compacto en la URL de inserción. El menú de perfiles ofrece Web, iOS, Android, macOS y Windows.
+Открывает экземпляры экранов и хранит их состояние в стеке.	Открывает отдельные экземпляры экранов и хранит их состояние в стеке.	Pushes screen instances onto a stack and preserves their state.	将页面实例压入栈并保留其状态。	Legt Ansichtsinstanzen auf einem Stapel ab und erhält ihren Zustand.	Añade instancias de pantalla a una pila y conserva su estado.
+Открыть Storybook ↗	Открыть Storybook ↗	Open Storybook ↗	打开 Storybook ↗	Storybook öffnen ↗	Abrir Storybook ↗
+Открыть документацию FFCrate	Открыть документацию FFCrate	Open FFCrate documentation	打开 FFCrate 文档	FFCrate-Dokumentation öffnen	Abrir la documentación de FFCrate
+Открыть живое демо	Попробовать Select	Try Select	试用 Select	Select ausprobieren	Probar Select
+Открыть приложение	Открыть приложение	Open app	打开应用	App öffnen	Abrir aplicación
+Отладка и проверка	Отладка и проверка	Debugging and testing	调试与测试	Debugging und Tests	Depuración y pruebas
+Отмена	Отмена	Cancel	取消	Abbrechen	Cancelar
+Отправлено: ⟦0⟧	Отправлено: ⟦0⟧	Submissions: ⟦0⟧	提交次数：⟦0⟧	Übermittelt: ⟦0⟧	Envíos: ⟦0⟧
+Отправляет выбранные фазы распознанных жестов в сцену.	Передаёт сцене выбранные фазы распознанных жестов.	Sends selected phases of recognized gestures to the scene.	将已识别手势的指定阶段发送给场景。	Leitet ausgewählte Phasen erkannter Gesten an die Szene weiter.	Envía a la escena determinadas fases de los gestos reconocidos.
+Отсутствует	Отсутствует	Unset	未设置	Nicht gesetzt	Sin definir
+Отчёт для CI	Отчёт для CI	CI report	持续集成报告	CI-Bericht	Informe de CI
+Оформление	Оформление	Styling	样式	Gestaltung	Estilos
+Пакет Cargo	Пакет Cargo	Cargo package	Cargo 包	Cargo-Paket	Paquete de Cargo
+Пакеты Cargo	Пакеты Cargo	Cargo packages	Cargo 包列表	Cargo-Pakete	Paquetes de Cargo
+Пакеты Cargo и сгенерированный справочник текущей сборки.	Пакеты Cargo и сгенерированный справочник текущей сборки.	Cargo packages and generated API reference for the current build.	当前构建的 Cargo 包与生成的 API 参考。	Cargo-Pakete und generierte API-Referenz des aktuellen Builds.	Paquetes de Cargo y referencia de API generada para la compilación actual.
+Пакеты и Rust API	Пакеты и Rust API	Packages and Rust API	包与 Rust API	Pakete und Rust-API	Paquetes y API de Rust
+Пакеты экосистемы	Пакеты экосистемы	Ecosystem packages	生态系统中的包	Pakete der Ökosysteme	Paquetes del ecosistema
+Панель в меню системы	Панель системного значка	System app panel	系统图标面板	Panel des Systemsymbols	Panel del icono del sistema
+Панель приложения в статус-баре macOS и системном трее Windows.	Панель приложения в строке меню macOS и области уведомлений Windows.	An app panel in the macOS menu bar and the Windows notification area.	在 macOS 菜单栏和 Windows 通知区域打开的应用面板。	Ein Anwendungsfenster in der macOS-Menüleiste und im Windows-Infobereich.	Panel de la aplicación en la barra de menús de macOS y en el área de notificación de Windows.
+Панель состояния	Панель состояния	Status panel	状态面板	Statusbereich	Panel de estado
+Параметры и методы	Параметры и методы	Parameters and methods	参数与方法	Parameter und Methoden	Parámetros y métodos
+Первое окно	Первое окно	First window	第一个窗口	Erstes Fenster	Primera ventana
+Первоисточник ↗	Первоисточник ↗	Upstream reference ↗	原始参考 ↗	Originaldokumentation ↗	Fuente original ↗
+Перед текстом	Перед текстом	Before the label	文字前	Vor der Beschriftung	Antes del texto
+Передайте ⟦0⟧ для текста с выделением, ссылками и inline-вставками в Canvas и нативной сцене. В DOM текстовая область работает как HTML textarea.	Передайте ⟦0⟧ для форматированного текста со ссылками и встроенными объектами в Canvas или нативной сцене. В DOM текстовая область использует HTML textarea.	Pass ⟦0⟧ for formatted text, links, and inline objects in Canvas or a native scene. In the DOM, the text area uses an HTML textarea.	在 Canvas 或原生场景中，通过 ⟦0⟧ 提供带格式、链接和行内对象的文本。DOM 文本区使用 HTML textarea。	Übergeben Sie ⟦0⟧ für formatierten Text, Links und Inline-Objekte in Canvas oder einer nativen Szene. Im DOM verwendet das Textfeld ein HTML-textarea-Element.	Pasa ⟦0⟧ para mostrar texto con formato, enlaces y objetos en línea en Canvas o en una escena nativa. En el DOM, el área de texto usa un elemento HTML textarea.
+Передайте ⟦0⟧ приложению через ⟦1⟧. Нажатие на значок в системной панели открывает окно с произвольной сценой FFCrate.	Подключите ⟦0⟧ через ⟦1⟧. Нажатие на системный значок открывает окно со сценой FFCrate.	Register ⟦0⟧ with ⟦1⟧. Clicking the system icon opens a window with the FFCrate scene you provide.	使用 ⟦1⟧ 注册 ⟦0⟧。点击系统图标可打开包含指定 FFCrate 场景的窗口。	Registrieren Sie ⟦0⟧ mit ⟦1⟧. Ein Klick auf das Systemsymbol öffnet ein Fenster mit der gewählten FFCrate-Szene.	Registra ⟦0⟧ con ⟦1⟧. Al pulsar el icono del sistema se abre una ventana con la escena de FFCrate que hayas definido.
+Переиспользовать ⟦0⟧ на desktop. Передавать импортёру открытый ресурс или поток, чтобы браузерная версия принимала тот же вход через форму выбора файла.	Использовать ⟦0⟧ в настольном приложении. Передавать импортёру открытый ресурс или поток, чтобы в браузере тот же вход можно было получить через выбор файла.	Reuse ⟦0⟧ on desktop. Pass an open resource or stream to the importer so the browser can accept the same input from its file picker.	桌面端复用 ⟦0⟧。向导入器传入已打开的资源或流，浏览器即可通过文件选择器接收相同输入。	Verwenden Sie ⟦0⟧ auch auf dem Desktop. Übergeben Sie dem Import eine geöffnete Ressource oder einen Stream, damit der Browser dieselben Daten aus seiner Dateiauswahl übernehmen kann.	Reutiliza ⟦0⟧ en escritorio. Pasa un recurso abierto o un flujo al importador para que el navegador pueda recibir la misma entrada desde su selector de archivos.
+Перейдите на FFCrate	Перейдите на FFCrate	Move to FFCrate	迁移到 FFCrate	Zu FFCrate wechseln	Migra a FFCrate
+Переключить состояние	Переключить состояние	Toggle state	切换状态	Status umschalten	Cambiar estado
+Переключить тему	Переключить тему	Toggle theme	切换主题	Design wechseln	Cambiar tema
+Перенесите знакомые библиотеки	Перенесите знакомые библиотеки	Migrate your libraries	迁移现有库	Bibliotheken migrieren	Migra tus bibliotecas
+Перенесите один маршрут с React на FFCrate и проверьте его на тех же данных и действиях.	Перенесите один маршрут с React на FFCrate и проверьте его на тех же данных и действиях.	Move one route from React to FFCrate and verify it with the same data and actions.	将一条路由从 React 迁移到 FFCrate，并用相同的数据和操作验证。	Migrieren Sie eine Route von React zu FFCrate und prüfen Sie sie mit denselben Daten und Aktionen.	Migra una ruta de React a FFCrate y compruébala con los mismos datos y acciones.
+Перенос библиотек и инструментов	Перенос библиотек и инструментов	Migrate libraries and tools	迁移库与工具	Bibliotheken und Werkzeuge migrieren	Migra bibliotecas y herramientas
+Переносит смонтированное содержимое в слой с сохранением состояния.	Перемещает содержимое в другой слой с сохранением состояния.	Moves mounted content into a layer while preserving its state.	将已挂载的内容移入浮层，同时保留其状态。	Verschiebt eingehängte Inhalte in eine andere Ebene und erhält ihren Zustand.	Mueve el contenido montado a otra capa y conserva su estado.
+Пикеры документов и фото	Выбор документов и фотографий	Document and photo pickers	文档与照片选择器	Dokument- und Fotoauswahl	Selectores de documentos y fotos
+План переноса	Как перенести	Port the feature	移植步骤	Funktion portieren	Porta la función
+Платформа	Платформа	Platform	平台	Plattform	Plataforma
+Платформы	Платформы	Platforms	平台	Plattformen	Plataformas
+Платформы и системные API	Платформы и системные API	Platforms and system APIs	平台和系统 API	Plattformen und System-APIs	Plataformas y API del sistema
+По области	По области	Fit to area	适应区域	An Bereich anpassen	Ajustar al área
+По умолчанию	По умолчанию	Default	默认	Vorgabe	Valor predeterminado
+По ширине устройства	По ширине устройства	Device width	设备宽度	Gerätebreite	Ancho del dispositivo
+Поведение	Поведение	Behavior	行为	Verhalten	Comportamiento
+Подпишитесь на ⟦0⟧, чтобы убрать слой из дерева при Escape или клике снаружи. ⟦1⟧ позволяет тому же клику активировать соседний элемент.	Обработайте ⟦0⟧, чтобы убрать слой из дерева по Escape или щелчку снаружи. ⟦1⟧ позволяет тем же щелчком активировать соседний элемент.	Handle ⟦0⟧ to remove the layer from the tree on Escape or an outside click. ⟦1⟧ lets the same click activate a neighboring element.	处理 ⟦0⟧，以便按 Escape 或点击浮层外部时从树中移除浮层。⟦1⟧ 允许同一次点击触发旁边的元素。	Verarbeiten Sie ⟦0⟧, um die Ebene bei Escape oder einem Klick außerhalb zu entfernen. Mit ⟦1⟧ kann derselbe Klick ein benachbartes Element aktivieren.	Procesa ⟦0⟧ para quitar la capa del árbol al pulsar Escape o hacer clic fuera. ⟦1⟧ permite que ese mismo clic active un elemento contiguo.
+Подсказка при наведении или фокусе с клавиатуры.	Подсказка при наведении или получении фокуса с клавиатуры.	A hint shown on hover or keyboard focus.	在指针悬停或获得键盘焦点时显示提示。	Ein Hinweis bei Mausberührung oder Tastaturfokus.	Ayuda que aparece al pasar el puntero o al recibir el foco de teclado.
+Поиск	Поиск	Search	搜索	Suche	Buscar
+Поиск по версии SDK	Поиск по версии SDK	Search by SDK version	按 SDK 版本搜索	Suche nach SDK-Version	Búsqueda por versión del SDK
+Поиск по документации	Поиск по документации	Search the documentation	搜索文档	Dokumentation durchsuchen	Buscar en la documentación
+Поиск: ⟦0⟧	Поиск: ⟦0⟧	Search: ⟦0⟧	搜索：⟦0⟧	Suche: ⟦0⟧	Búsqueda: ⟦0⟧
+Покрытие в FFCrate	Что поддерживается в FFCrate	What FFCrate supports	FFCrate 支持的功能	Was FFCrate unterstützt	Qué admite FFCrate
+Поле с подписью, ошибкой, подсказкой и типом значения.	Поле с подписью, подсказкой, сообщением об ошибке и заданным типом значения.	A field with a label, a hint, a validation message, and a value type.	带标签、提示和验证消息的字段，可指定值类型。	Ein Feld mit Beschriftung, Hinweis, Validierungsmeldung und Werttyp.	Campo con etiqueta, ayuda, mensaje de validación y tipo de valor.
+Полные сигнатуры в Rust API ↗	Полные сигнатуры в Rust API ↗	Full signatures in the Rust API ↗	在 Rust API 中查看完整签名 ↗	Vollständige Signaturen in der Rust-API ↗	Firmas completas en la API de Rust ↗
+Поместите шапку, меню или редактор рядом с контейнером ⟦0⟧. При смене маршрута передайте новую страницу. Сохраняйте одинаковый ⟦1⟧ для одной и той же оболочки.	Расположите заголовок, меню или редактор рядом с ⟦0⟧. При смене маршрута передайте новую страницу. Для одной раскладки сохраняйте тот же ⟦1⟧.	Place the header, menu, or editor alongside ⟦0⟧. Pass a new page when the route changes and retain the same ⟦1⟧ for the shared layout.	将标题、菜单或编辑器放在 ⟦0⟧ 旁边。路由变化时传入新页面，为共享布局保留同一个 ⟦1⟧。	Platzieren Sie Kopfbereich, Menü oder Editor neben ⟦0⟧. Übergeben Sie bei einem Routenwechsel die neue Seite. Für dasselbe Layout behalten Sie ⟦1⟧ bei.	Coloca el encabezado, el menú o el editor junto a ⟦0⟧. Pasa una página nueva al cambiar la ruta y conserva el mismo ⟦1⟧ para el diseño compartido.
+Попробуйте поиск и множественный выбор.	Попробуйте поиск и множественный выбор.	Try search and multiple selection.	试用搜索和多选功能。	Probieren Sie die Suche und die Mehrfachauswahl aus.	Prueba la búsqueda y la selección múltiple.
+Попробуйте поиск и множественный выбор. ⟦0⟧	Попробуйте поиск и множественный выбор. ⟦0⟧	Try search and multiple selection. ⟦0⟧	试用搜索和多选功能。⟦0⟧	Probieren Sie die Suche und die Mehrfachauswahl aus. ⟦0⟧	Prueba la búsqueda y la selección múltiple. ⟦0⟧
+Порядок по звёздам GitHub. Для языковых и системных стеков указан репозиторий или проект, по которому снят показатель. Строки без счётчика идут далее по алфавиту.	Порядок по звёздам GitHub. Для языковых и системных стеков указан репозиторий или проект, по которому снят показатель. Строки без счётчика идут далее по алфавиту.	Sorted by GitHub stars. Language and platform stacks name the repository or project measured. Unmeasured entries follow in alphabetical order.	按 GitHub 星标排序。语言和平台技术栈标注了所用的仓库或项目。无指标的条目随后按字母排序。	Sortiert nach GitHub-Sternen. Bei Sprach- und Plattform-Stacks ist das gemessene Repository oder Projekt angegeben. Einträge ohne Kennzahl folgen alphabetisch.	Orden por estrellas de GitHub. Las pilas de lenguajes y plataformas indican el repositorio o proyecto medido. Las entradas sin datos van después, en orden alfabético.
+После текста	После текста	After the label	文字后	Nach der Beschriftung	Después del texto
+Поставка	Сборка и распространение	Build and distribution	构建与分发	Build und Verteilung	Compilación y distribución
+Потоки и задачи	Потоки и задачи	Threads and tasks	线程与任务	Threads und Aufgaben	Hilos y tareas
+Практика	Практика	Practice	实践	Praxis	Práctica
+Превью	Превью	Preview	预览	Vorschau	Vista previa
+Превью устройств	Превью устройств	Device preview	设备预览	Gerätevorschau	Vista previa de dispositivos
+Предыдущий	Предыдущий	Previous	上一项	Zurück	Anterior
+Привязанная к элементу панель с заголовком и содержимым.	Всплывающая панель с заголовком и содержимым, привязанная к элементу.	An anchored panel with a heading and content.	锚定到元素的浮层，带有标题和内容。	Ein an ein Element gebundenes Panel mit Überschrift und Inhalt.	Panel anclado a un elemento, con título y contenido.
+Привязка к элементу	Привязка к элементу	Anchoring to an element	锚定到元素	An ein Element binden	Anclar a un elemento
+Приложения Storybook	Приложения Storybook	Storybook apps	Storybook 应用	Storybook-Apps	Aplicaciones de Storybook
+Пример	Пример	Example	示例	Beispiel	Ejemplo
+Пример в Storybook	Пример в Storybook	Storybook example	Storybook 示例	Storybook-Beispiel	Ejemplo en Storybook
+Пример недоступен	Пример недоступен	Example unavailable	示例不可用	Beispiel nicht verfügbar	Ejemplo no disponible
+Пример переноса экрана React с кодом	Пример переноса экрана React с кодом	React screen migration example	React 页面迁移示例	Beispiel für die Migration einer React-Ansicht	Ejemplo de migración de una pantalla React
+Проверка в системе	Проверка в системе	Testing on desktop	在桌面系统中测试	Test auf dem Desktop	Prueba en escritorio
+Проверка и диагностика	Проверка и диагностика	Testing and diagnostics	测试和诊断	Tests und Diagnose	Pruebas y diagnóstico
+Проверка интерфейса	Проверка интерфейса	UI verification	界面验证	UI-Prüfung	Verificación de interfaz
+Проверка переноса	Сравнение двух версий	Compare both versions	比较两个版本	Beide Versionen vergleichen	Compara las dos versiones
+Прокрутка произвольного содержимого с сохранением позиции.	Прокрутка произвольного содержимого с сохранением позиции.	Scrolls arbitrary content and preserves the scroll position.	滚动任意内容并保留滚动位置。	Ermöglicht das Scrollen beliebiger Inhalte und behält die Scrollposition bei.	Desplaza cualquier contenido y conserva la posición de desplazamiento.
+Простой текст, абзацы, заголовки и типографика.	Обычный текст, абзацы и заголовки с настройкой типографики.	Plain text, paragraphs, headings, and typography.	纯文本、段落、标题及其排版。	Einfacher Text, Absätze, Überschriften und Typografie.	Texto sencillo, párrafos, encabezados y tipografía.
+Профили браузера воспроизводят размер и безопасные области устройства. Системные функции проверяйте в нативном хосте целевой платформы.	Профили браузера воспроизводят размер и безопасные области устройства. Системные функции проверяйте в нативном хосте целевой платформы.	Browser profiles reproduce device dimensions and safe areas. Verify system features in the native host on the target platform.	浏览器配置模拟设备尺寸和安全区域。请在目标平台的原生应用中验证系统功能。	Browserprofile bilden Gerätegröße und sichere Bereiche ab. Prüfen Sie Systemfunktionen im nativen Host der Zielplattform.	Los perfiles del navegador reproducen las dimensiones y las áreas seguras del dispositivo. Comprueba las funciones del sistema en el entorno nativo de la plataforma de destino.
+Профиль платформы	Профиль платформы	Platform profile	平台配置	Plattformprofil	Perfil de plataforma
+Путь к изображению AppKit или ICO для Windows.	Путь к изображению AppKit или файлу ICO для Windows.	Path to an AppKit image or to an ICO file on Windows.	AppKit 图像或 Windows ICO 文件的路径。	Pfad zu einem AppKit-Bild oder zu einer ICO-Datei unter Windows.	Ruta a una imagen de AppKit o a un archivo ICO para Windows.
+Работа после закрытия окна	Работа после закрытия окна	Running after the window closes	关闭窗口后继续运行	Weiterbetrieb nach Schließen des Fensters	Funcionamiento tras cerrar la ventana
+Работа с агентами	Работа с агентами	Working with agents	与智能体协作	Arbeit mit Agenten	Trabajo con agentes
+Развернуть	Развернуть	Maximize	最大化	Maximieren	Maximizar
+Развитие и проверка	Разработка и проверки	Development and testing	开发与测试	Entwicklung und Tests	Desarrollo y pruebas
+Развёрнутые демонстрации	Примеры в Storybook	Storybook demos	Storybook 演示	Storybook-Beispiele	Demostraciones en Storybook
+Разделы документации	Разделы документации	Documentation sections	文档章节	Abschnitte der Dokumentation	Secciones de la documentación
+Разделы миграции	Разделы миграции	Migration sections	迁移章节	Migrationsbereiche	Secciones de migración
+Размер	Размер	Size	尺寸	Größe	Tamaño
+Размеры превью	Размеры превью	Preview dimensions	预览尺寸	Vorschauabmessungen	Dimensiones de la vista previa
+Размещает дочерние узлы по вертикали.	Размещает дочерние узлы по вертикали.	Arranges child nodes vertically.	垂直排列子节点。	Ordnet Kindknoten vertikal an.	Distribuye los nodos hijos en vertical.
+Размещает узлы друг над другом.	Размещает узлы слоями.	Places nodes in overlapping layers.	将节点分层叠放。	Ordnet Knoten in überlappenden Ebenen an.	Superpone los nodos en capas.
+Размытие фона за поверхностью.	Размывает содержимое за поверхностью.	Blurs the content behind a surface.	模糊表面后方的内容。	Macht den Inhalt hinter einer Oberfläche unscharf.	Desenfoca el contenido detrás de una superficie.
+Разработка с ИИ	Разработка с ИИ	Develop with AI	使用 AI 开发	Mit KI entwickeln	Desarrollar con IA
+Раскладка	Раскладка	Layout	布局	Layout	Distribución
+Раскладка и списки	Раскладка и списки	Layout and lists	布局与列表	Layout und Listen	Distribución y listas
+Реализовано	Реализовано	Implemented	已实现	Implementiert	Implementado
+Регистрирует системный значок в нативном хосте.	Регистрирует системный значок в нативном хосте.	Registers the system icon in the native host.	在原生宿主中注册系统图标。	Registriert das Systemsymbol im nativen Host.	Registra el icono del sistema en el host nativo.
+Режим окна	Режим окна	Window mode	窗口模式	Fenstermodus	Modo de ventana
+Релизы и OTA	Релизы и OTA	Releases and OTA	发布与 OTA	Releases und OTA	Versiones y OTA
+Ресурсы для агентов	Ресурсы для агентов	Agent resources	智能体资源	Ressourcen für Agenten	Recursos para agentes
+Референс	Внешний проект	External project	外部项目	Externes Projekt	Proyecto externo
+Руководства	Руководства	Guides	指南	Leitfäden	Guías
+Руководства и референсы	Руководства и справочные материалы	Guides and reference	指南与参考	Leitfäden und Referenzmaterial	Guías y referencia
+Руководство	Руководство	Guide	指南	Leitfaden	Guía
+Сборка и выпуск	Сборка и выпуск	Build and release	构建与发布	Build und Veröffentlichung	Compilación y publicación
+Сбросить	Сбросить	Reset	重置	Zurücksetzen	Restablecer
+Сбросить сцену	Сбросить сцену	Reset scene	重置场景	Szene zurücksetzen	Restablecer escena
+Свернуть	Свернуть	Minimize	最小化	Minimieren	Minimizar
+Светлая	Светлая	Light	浅色	Hell	Claro
+Свойства компонента	Свойства компонента	Component properties	组件属性	Komponenteneigenschaften	Propiedades del componente
+Связанная библиотека	Связанная библиотека	Related library	相关库	Verwandte Bibliothek	Biblioteca relacionada
+Связанные компоненты	Связанные компоненты	Related components	相关组件	Verwandte Komponenten	Componentes relacionados
+Связывает варианты и поддерживает навигацию клавишами со стрелками.	Объединяет варианты и поддерживает переход между ними клавишами со стрелками.	Groups radio options and supports arrow-key navigation.	将单选项分组，并支持方向键导航。	Gruppiert Optionsfelder und unterstützt die Navigation mit den Pfeiltasten.	Agrupa botones de opción y permite navegar con las teclas de flecha.
+Сейчас веб-Storybook сохраняет один черновик в IndexedDB, PWA кеширует ресурсы, а desktop открывает системные файловые диалоги. ⟦0⟧ · ⟦1⟧	Веб-Storybook сохраняет один черновик в IndexedDB. PWA кеширует ресурсы, а настольный хост открывает системные диалоги для работы с файлами. ⟦0⟧ · ⟦1⟧	Web Storybook saves one draft in IndexedDB. The PWA caches assets, and the desktop host opens system file dialogs. ⟦0⟧ · ⟦1⟧	Web Storybook 在 IndexedDB 中保存一份草稿。PWA 缓存资源，桌面宿主打开系统文件对话框。⟦0⟧ · ⟦1⟧	Web Storybook speichert einen Entwurf in IndexedDB. Die PWA speichert Ressourcen im Cache, und der Desktop-Host öffnet Systemdateidialoge. ⟦0⟧ · ⟦1⟧	Web Storybook guarda un borrador en IndexedDB. La PWA guarda recursos en caché y el host de escritorio abre los diálogos de archivos del sistema. ⟦0⟧ · ⟦1⟧
+Сенсорная область	Увеличенная область нажатия	Larger touch target	增大触控区域	Größerer Berührungsbereich	Área táctil ampliada
+Сервис	Сервис	Service	服务	Dienst	Servicio
+Сетка с фиксированными и долевыми колонками.	Сетка с колонками фиксированной и пропорциональной ширины.	A grid with fixed-width and fractional columns.	支持固定宽度与按比例分配的列。	Ein Raster mit festen und anteiligen Spaltenbreiten.	Cuadrícula con columnas de ancho fijo y proporcional.
+Сигнатура в Rustdoc	Сигнатура в Rustdoc	Signature in Rustdoc	Rustdoc 中的签名	Signatur in Rustdoc	Firma en Rustdoc
+Системное действие	Системное действие	System action	系统操作	Systemaktion	Acción del sistema
+Системное действие для закрытия, сворачивания или смены состояния окна.	Кнопка закрытия, сворачивания или переключения размера окна.	A system button that closes, minimizes, or toggles the window between maximized and restored.	用于关闭、最小化或切换最大化状态的系统按钮。	Eine Systemschaltfläche zum Schließen, Minimieren oder Umschalten der Fenstergröße.	Botón del sistema para cerrar, minimizar o alternar entre maximizar y restaurar la ventana.
+Системные службы	Системные службы	System services	系统服务	Systemdienste	Servicios del sistema
+Системный вид	Системная иконка	System icon	系统图标	Systemsymbol	Icono del sistema
+Системный выбор файла.	Открывает системный диалог выбора файла.	Opens the system file picker.	打开系统文件选择器。	Öffnet die Systemdateiauswahl.	Abre el selector de archivos del sistema.
+Системный шрифт / стиль узла	Системный шрифт / стиль узла	System font / node style	系统字体／节点样式	Systemschrift / Knotenstil	Fuente del sistema / estilo del nodo
+Скопировать код	Скопировать код	Copy code	复制代码	Code kopieren	Copiar código
+Скопировать команду	Скопировать команду	Copy command	复制命令	Befehl kopieren	Copiar comando
+Скруглённая	Скруглённая	Rounded	圆角	Abgerundet	Redondeada
+Скрыть	Скрыть	Hide	隐藏	Ausblenden	Ocultar
+Следующий	Следующий	Next	下一项	Weiter	Siguiente
+Службы ⟦0⟧ продолжают работать, пока активно приложение с системным значком. Вынесите кнопку явного выхода в меню, если пользователю нужно завершить процесс.	Службы ⟦0⟧ продолжают работать, пока запущено приложение с системным значком. Добавьте в меню команду выхода, чтобы пользователь мог завершить приложение.	⟦0⟧ services keep running while the app remains active in the system area. Add a Quit action to the menu so users can exit the app.	只要带有系统图标的应用保持运行，⟦0⟧ 服务就会继续工作。可以在菜单中添加退出操作。	⟦0⟧-Dienste laufen weiter, solange die Anwendung mit dem Systemsymbol aktiv ist. Fügen Sie einen Menüpunkt zum Beenden der Anwendung hinzu.	Los servicios ⟦0⟧ siguen activos mientras se ejecute la aplicación con su icono visible. Añade una opción de salida al menú.
+Смена	Смена	Shift	班次	Schicht	Turno
+Смена ⟦0⟧	Смена ⟦0⟧	Shift ⟦0⟧	班次 ⟦0⟧	Schicht ⟦0⟧	Turno ⟦0⟧
+Смены	Смены	Shifts	班次	Schichten	Turnos
+Собственная шапка	Пользовательский заголовок окна	Custom title bar	自定义标题栏	Benutzerdefinierte Titelleiste	Barra de título personalizada
+Совпадений нет.	Совпадений нет.	No matches.	未找到匹配结果。	Keine Treffer.	No hay resultados.
+Содержание раздела	Содержание раздела	Section navigation	分区导航	Bereichsnavigation	Navegación de la sección
+Создать проект с каталогом	Создать проект с каталогом	Create a project with a catalogue	创建带目录的项目	Ein Projekt mit Katalog erstellen	Crear un proyecto con catálogo
+Соседние компоненты	Переход между компонентами	Component navigation	组件导航	Komponentennavigation	Navegación por componentes
+Состояние и вычисления	Состояние и вычисления	State and computed values	状态与计算值	Zustand und berechnete Werte	Estado y valores calculados
+Состояние и эффекты	Состояние и эффекты	State and effects	状态与副作用	Zustand und Effekte	Estado y efectos
+Сохранение…	Сохранение…	Saving…	正在保存…	Wird gespeichert…	Guardando…
+Сохранить	Сохранить	Save	保存	Speichern	Guardar
+Сохранить PNG	Сохранить PNG	Save PNG	保存为 PNG	PNG speichern	Guardar PNG
+Сохраняйте исходный RichDocument, если нужны цвета, размер шрифта, вложенные виджеты или индивидуальная обрезка картинки. Экспорт Markdown предназначен для переносимого текстового представления.	Храните исходный RichDocument для сохранения цветов, размеров шрифта, вложенных виджетов и обрезки изображений. Экспорт Markdown даёт переносимое текстовое представление.	Keep the original RichDocument to retain colors, font sizes, embedded widgets, or image crops. Export Markdown for a portable text representation.	若要保留颜色、字号、嵌入组件或图像裁剪，请保存原始 RichDocument。导出 Markdown 可获得便于交换的文本。	Behalten Sie das ursprüngliche RichDocument, um Farben, Schriftgrößen, eingebettete Widgets oder Bildausschnitte zu erhalten. Der Markdown-Export liefert eine portable Textfassung.	Conserva el RichDocument original para mantener colores, tamaños de fuente, widgets incrustados y recortes de imagen. Exporta Markdown para obtener una versión de texto portátil.
+Списки и данные	Списки и данные	Lists and data	列表与数据	Listen und Daten	Listas y datos
+Справочник	Справочник	Reference	参考手册	Referenz	Referencia
+Справочник хуков	Справочник хуков	Hook reference	Hook 参考	Hook-Referenz	Referencia de hooks
+Сравнение с FFCrate	Сравнение с FFCrate	Comparison with FFCrate	与 FFCrate 的比较	Vergleich mit FFCrate	Comparación con FFCrate
+Сравните ⟦0⟧ и ⟦1⟧ в живом примере. Первый показывает изображение целиком, второй заполняет область с возможной обрезкой. ⟦2⟧ подгоняет ширину и высоту независимо.	Сравните ⟦0⟧ и ⟦1⟧ в интерактивном примере. Первый режим показывает изображение целиком, второй заполняет всю область и при необходимости обрезает края. ⟦2⟧ масштабирует ширину и высоту независимо.	Compare ⟦0⟧ and ⟦1⟧ in the interactive example. The first shows the entire image. The second fills the area and crops if needed. ⟦2⟧ scales width and height independently.	在交互示例中对比 ⟦0⟧ 和 ⟦1⟧。前者完整显示图像，后者填满区域并在需要时裁剪。⟦2⟧ 独立缩放宽度和高度。	Vergleichen Sie ⟦0⟧ und ⟦1⟧ im interaktiven Beispiel. Der erste Modus zeigt das ganze Bild, der zweite füllt den Bereich und schneidet bei Bedarf Ränder ab. ⟦2⟧ skaliert Breite und Höhe separat.	Compara ⟦0⟧ y ⟦1⟧ en el ejemplo interactivo. El primero muestra la imagen completa y el segundo rellena el área, con recorte si hace falta. ⟦2⟧ escala el ancho y el alto de forma independiente.
+Ссылка на проверенный URI, зарегистрированный за приложением.	Ссылка на проверенный URI, который открывает зарегистрированное приложение.	A link to a validated URI handled by a registered application.	指向经验证的 URI，由已注册的应用处理。	Ein Link zu einer geprüften URI, die eine registrierte Anwendung verarbeitet.	Enlace a un URI validado que abre una aplicación registrada.
+Ссылка на страницу или ресурс с HTML-семантикой.	Ссылка на страницу или ресурс с HTML-семантикой.	A link to a page or resource with HTML link semantics.	链接到页面或资源，保留 HTML 链接语义。	Ein Link zu einer Seite oder Ressource mit HTML-Linksemantik.	Enlace a una página o recurso con semántica de enlace HTML.
+Ссылки на значения и элементы	Ссылки на значения и элементы	Value and element refs	值引用与元素引用	Wert- und Elementreferenzen	Referencias a valores y elementos
+Статический экспорт включает HTML для маршрутов, Wasm, манифест и service worker. Раздел компонентов использует этот же Storybook.	Статический экспорт включает HTML для маршрутов, Wasm, манифест и service worker. Примеры компонентов используют тот же Storybook.	The static export includes route HTML, Wasm, a manifest, and a service worker. The component section uses the same Storybook.	静态导出包括各路由的 HTML、Wasm、清单和 Service Worker。组件章节使用同一个 Storybook。	Der statische Export enthält HTML für die Routen, Wasm, ein Manifest und einen Service Worker. Der Komponentenbereich nutzt dasselbe Storybook.	La exportación estática incluye el HTML de las rutas, Wasm, un manifiesto y un service worker. La sección de componentes usa el mismo Storybook.
+Статус	Статус	Status	状态	Status	Estado
+Стили и темы	Стили и темы	Styles and themes	样式与主题	Stile und Designs	Estilos y temas
+Строит шапку с областью перетаскивания.	Создаёт заголовок окна с областью перетаскивания.	Creates a title bar with a drag region.	创建带拖动区域的窗口标题栏。	Erstellt eine Fenstertitelleiste mit einem Ziehbereich.	Crea una barra de título con un área de arrastre.
+Строк: ⟦0⟧	Строк: ⟦0⟧	Lines: ⟦0⟧	行数：⟦0⟧	Zeilen: ⟦0⟧	Líneas: ⟦0⟧
+Строка ⟦0⟧	Строка ⟦0⟧	Row ⟦0⟧	第 ⟦0⟧ 行	Zeile ⟦0⟧	Fila ⟦0⟧
+Сцена	Сцена	Scene	场景	Szene	Escena
+Сцена и компоненты	Перенос представления	Port the view	移植视图	Ansicht portieren	Porta la vista
+Сценарии	Сценарии	Scenarios	场景	Szenarien	Casos de uso
+Сценарии и поведение	Сценарии и поведение	Scenarios and behavior	使用场景与行为	Szenarien und Verhalten	Casos de uso y comportamiento
+Счётчик	Счётчик	Counter	计数器	Zähler	Contador
+Счётчик на Rust	Счётчик на Rust	Counter in Rust	Rust 计数器	Zähler in Rust	Contador en Rust
+Таблица методов	Таблица методов	Method reference	方法列表	Methodenübersicht	Referencia de métodos
+Таблицы	Таблицы	Tables	表格	Tabellen	Tablas
+Текст и медиа	Текст и медиа	Text and media	文本与媒体	Text und Medien	Texto y contenido multimedia
+Текст кнопки	Текст кнопки	Button label	按钮文字	Schaltflächenbeschriftung	Texto del botón
+Тема	Тема	Theme	主题	Design	Tema
+Тип записи	Тип записи	Entry type	条目类型	Eintragstyp	Tipo de entrada
+Типизированная таблица с сортировкой, выбором и фильтром периода.	Типизированная таблица с сортировкой, выбором строк и фильтром по диапазону дат.	A typed table with sorting, row selection, and a date range filter.	支持排序、行选择和日期范围筛选的类型化表格。	Eine typisierte Tabelle mit Sortierung, Zeilenauswahl und Datumsfilter.	Tabla tipada con ordenación, selección de filas y filtro por intervalo de fechas.
+Типизированные колонки, сортировка, выбор строк и фильтр по календарному периоду.	Типизированные колонки, сортировка, выбор строк и фильтр по датам.	Typed columns, sorting, row selection, and calendar date filters.	类型化列、排序、行选择和日期筛选。	Typisierte Spalten, Sortierung, Zeilenauswahl und Filter für Datumsbereiche.	Columnas tipadas, ordenación, selección de filas y filtros de fecha.
+Типизированный глиф со своим размером и цветом.	Типизированная иконка с настраиваемым размером и цветом.	A typed icon glyph with configurable size and color.	类型化图标字形，可配置尺寸和颜色。	Ein typisiertes Symbol mit konfigurierbarer Größe und Farbe.	Glifo de icono tipado, con tamaño y color configurables.
+Тёмная	Тёмная	Dark	深色	Dunkel	Oscuro
+Убирает системную шапку для компоновки собственных кнопок.	Скрывает системный заголовок окна, освобождая место для собственных кнопок.	Hides the system title bar so you can arrange your own buttons.	隐藏系统标题栏，以便布置自定义按钮。	Blendet die Systemtitelleiste aus, damit Sie eigene Schaltflächen anordnen können.	Oculta la barra de título del sistema para que puedas colocar tus propios botones.
+Увеличить	Увеличить	Increase	增加	Erhöhen	Aumentar
+Удалить	Удалить	Delete	删除	Löschen	Eliminar
+Уменьшить	Уменьшить	Decrease	减少	Verringern	Reducir
+Упаковка и установщик	Упаковка и установщик	Packaging and installation	打包与安装	Paketierung und Installation	Empaquetado e instalación
+Упаковщик	Упаковщик	Packager	打包工具	Paketierungswerkzeug	Empaquetador
+Установите инструментальную цель wasm32-unknown-unknown, соберите экспорт и запустите сервер. Команды рассчитаны на корень FFCrate.	Установите цель wasm32-unknown-unknown, соберите статический экспорт и запустите сервер. Выполняйте команды из корня репозитория FFCrate.	Install the wasm32-unknown-unknown target, build the static export, and start the server. Run the commands from the root of the FFCrate repository.	安装 wasm32-unknown-unknown 目标，构建静态导出并启动服务器。请从 FFCrate 仓库的根目录运行命令。	Installieren Sie das Ziel wasm32-unknown-unknown, erstellen Sie den statischen Export und starten Sie den Server. Führen Sie die Befehle im Stammverzeichnis des FFCrate-Repositorys aus.	Instala el destino wasm32-unknown-unknown, genera la exportación estática e inicia el servidor. Ejecuta los comandos desde la raíz del repositorio de FFCrate.
+Устройство	Устройство	Device	设备	Gerät	Dispositivo
+Фиксированный оттенок	Фиксированный оттенок	Fixed shade	固定色阶	Fester Farbton	Tono fijo
+Фиксированный промежуток или гибкое свободное место.	Добавляет фиксированный промежуток или занимает свободное место.	Adds a fixed gap or takes up available space.	插入固定间距，或占用可用空间。	Fügt einen festen Abstand ein oder nimmt freien Platz ein.	Añade un espacio fijo u ocupa el espacio disponible.
+Фильтр ⟦0⟧	Фильтр ⟦0⟧	Filter ⟦0⟧	筛选器 ⟦0⟧	Filter ⟦0⟧	Filtro ⟦0⟧
+Фоновые задачи	Фоновые задачи	Background tasks	后台任务	Hintergrundaufgaben	Tareas en segundo plano
+Форма	Форма	Form	表单	Formular	Formulario
+Форма кнопки	Форма кнопки	Button shape	按钮形状	Schaltflächenform	Forma del botón
+Формы	Формы	Forms	表单	Formulare	Formularios
+Фреймворк	Фреймворк	Framework	框架	Framework	Framework
+Фреймворки	Фреймворки	Frameworks	框架	Frameworks	Frameworks
+Функциональный стиль	Функциональный стиль	Functional style	函数式写法	Funktionaler Stil	Estilo funcional
+Хранение данных	Хранение данных	Data storage	数据存储	Datenspeicherung	Almacenamiento de datos
+Хуки	Хуки	Hooks	Hook	Hooks	Hooks
+Частично	Частично	Partial	部分实现	Teilweise implementiert	Implementación parcial
+Частичное покрытие	Частичное покрытие	Partial coverage	部分支持	Teilweise abgedeckt	Cobertura parcial
+Чего не хватает в FFCrate	Чего не хватает в FFCrate	FFCrate coverage gaps	FFCrate 尚缺功能	Fehlende Funktionen in FFCrate	Funciones pendientes en FFCrate
+Чтение и запись файлов, каталоги и потоки. Expo FileSystem предлагает ⟦0⟧, ⟦1⟧ и ⟦2⟧, legacy сохраняет прежний процедурный API. ⟦3⟧ даёт нативный ввод-вывод, ⟦4⟧ добавляет заменяемую файловую систему и реализацию в памяти.	Чтение и запись файлов, каталоги и потоки. Expo FileSystem предоставляет ⟦0⟧, ⟦1⟧ и ⟦2⟧. Модуль legacy сохраняет прежний процедурный API. ⟦3⟧ обеспечивает нативный ввод-вывод, а ⟦4⟧ добавляет заменяемую файловую систему и реализацию в памяти.	Read and write files, directories, and streams. Expo FileSystem provides ⟦0⟧, ⟦1⟧, and ⟦2⟧. The legacy module preserves the procedural API. ⟦3⟧ provides native I/O, and ⟦4⟧ adds a replaceable filesystem and an in-memory implementation.	读写文件，管理目录和流。Expo FileSystem 提供 ⟦0⟧、⟦1⟧ 和 ⟦2⟧，legacy 模块保留原有过程式 API。⟦3⟧ 提供原生 I/O，⟦4⟧ 提供可替换的文件系统及内存实现。	Lesen und Schreiben von Dateien, Verzeichnisse und Streams. Expo FileSystem bietet ⟦0⟧, ⟦1⟧ und ⟦2⟧. Das Legacy-Modul behält die prozedurale API bei. ⟦3⟧ stellt native Ein- und Ausgabe bereit, und ⟦4⟧ ergänzt ein austauschbares Dateisystem und eine Speicherimplementierung.	Lectura y escritura de archivos, directorios y flujos. Expo FileSystem ofrece ⟦0⟧, ⟦1⟧ y ⟦2⟧. El módulo legacy conserva la API procedimental. ⟦3⟧ aporta E/S nativa y ⟦4⟧ añade un sistema de archivos intercambiable con una implementación en memoria.
+Что чем заменить	Соответствия API	API mapping	API 对照	API-Zuordnung	Correspondencia de API
+Шаблон собирает приложение и Storybook из общих Rust-сцен. Флаг --no-storybook оставляет только приложение.	Шаблон собирает приложение и Storybook из общих Rust-сцен. Флаг --no-storybook оставляет только приложение.	The template builds the app and Storybook from the same Rust scenes. Use --no-storybook to create only the app.	模板使用共享的 Rust 场景构建应用和 Storybook。使用 --no-storybook 可仅创建应用。	Die Vorlage baut Anwendung und Storybook aus gemeinsamen Rust-Szenen. Mit --no-storybook wird nur die Anwendung erstellt.	La plantilla compila la aplicación y Storybook a partir de las mismas escenas de Rust. Usa --no-storybook para crear solo la aplicación.
+Ширина примера	Ширина примера	Example width	示例宽度	Beispielbreite	Ancho del ejemplo
+Шкала с подписью, заданным значением или неопределённым ходом.	Индикатор прогресса с подписью, известным значением или неопределённой длительностью.	A labeled progress indicator with determinate and indeterminate modes.	带标签的进度指示器，支持确定和不确定进度。	Eine beschriftete Fortschrittsanzeige mit bestimmtem oder unbestimmtem Fortschritt.	Indicador de progreso con etiqueta y modos determinado e indeterminado.
+Шкалы цвета и роли, которые меняются при переключении темы.	Цветовые шкалы и семантические роли для разных тем.	Color scales and semantic roles for different themes.	适用于不同主题的色阶和语义颜色角色。	Farbskalen und semantische Farbrollen für verschiedene Designs.	Escalas de color y roles semánticos para distintos temas.
+Экосистема	Экосистема	Ecosystem	生态系统	Ökosystem	Ecosistema
+Экосистемы	Экосистемы	Ecosystems	生态系统	Ökosysteme	Ecosistemas
+Элементы управления	Элементы управления	Controls	控件	Steuerelemente	Controles
+Эффекты и диагностика	Эффекты и диагностика	Effects and debugging	副作用与调试	Effekte und Debugging	Efectos y depuración
+Ядро FFCrate	Ядро FFCrate	FFCrate core	FFCrate 核心	FFCrate-Kern	Núcleo de FFCrate
+Ядро и примитивы	Ядро и примитивы	Core and primitives	核心与基础组件	Kern und Primitive	Núcleo y primitivas
+Язык	Язык	Language	语言	Sprache	Idioma
+на Rust	на Rust	in Rust	使用 Rust	in Rust	en Rust
+● Линия 03	● Линия 03	● Line 03	● 产线 03	● Linie 03	● Línea 03
+⟦0⟧ Open a bundled composition and compare the first, middle and last frames with the source player.	⟦0⟧ Откройте композицию из пакета и сравните первый, средний и последний кадры с исходным плеером.	⟦0⟧ Open a bundled composition and compare the first, middle and last frames with the source player.	⟦0⟧ 打开打包的合成，与源播放器比较首帧、中间帧和最后一帧。	⟦0⟧ Öffne eine mitgelieferte Komposition und vergleiche erstes, mittleres und letztes Bild mit dem ursprünglichen Player.	⟦0⟧ Abre una composición incluida en el archivo y compara el primer fotograma, uno intermedio y el último con el reproductor original.
+⟦0⟧ Pause at a marker, change the theme and resume. Check that the displayed frame stays in the same segment.	⟦0⟧ Поставьте на паузу у маркера, смените тему и продолжите. Убедитесь, что кадр остался в том же отрезке.	⟦0⟧ Pause at a marker, change the theme and resume. Check that the displayed frame stays in the same segment.	⟦0⟧ 在标记处暂停，切换主题后继续播放。确认显示的帧仍在同一区段内。	⟦0⟧ Pausiere an einer Markierung, wechsle das Theme und spiele weiter. Prüfe, ob das Bild im selben Segment bleibt.	⟦0⟧ Pausa en un marcador, cambia de tema y reanuda. Comprueba que el fotograma sigue en el mismo segmento.
+⟦0⟧ задаёт собственный pressable, ⟦1⟧ настраивает однострочное поле, ⟦2⟧ заменяет содержимое стандартной кнопки. ⟦3⟧ и ⟦4⟧ позволяют разместить значок, подпись и вторую строку.	⟦0⟧ задаёт собственный Pressable, ⟦1⟧ настраивает однострочное поле, а ⟦2⟧ заменяет содержимое стандартной кнопки. ⟦3⟧ и ⟦4⟧ позволяют добавить значок, подпись и вторую строку.	⟦0⟧ provides a custom Pressable, ⟦1⟧ configures the single-line input, and ⟦2⟧ replaces the default button content. ⟦3⟧ and ⟦4⟧ can show an icon, a label, and a second line.	⟦0⟧ 设置自定义 Pressable，⟦1⟧ 配置单行输入框，⟦2⟧ 替换默认按钮内容。⟦3⟧ 和 ⟦4⟧ 可显示图标、标签和第二行文本。	⟦0⟧ stellt ein eigenes Pressable bereit, ⟦1⟧ konfiguriert das einzeilige Feld, und ⟦2⟧ ersetzt den Standardinhalt der Schaltfläche. ⟦3⟧ und ⟦4⟧ können Symbole, Beschriftungen und eine zweite Zeile anzeigen.	⟦0⟧ proporciona un Pressable personalizado, ⟦1⟧ configura el campo de una línea y ⟦2⟧ sustituye el contenido predeterminado del botón. ⟦3⟧ y ⟦4⟧ pueden mostrar un icono, una etiqueta y una segunda línea.
+⟦0⟧ и ⟦1⟧ располагают иконку по сторонам текста. Для кнопки без видимого текста передайте ⟦2⟧ и задайте доступное имя в ⟦3⟧. В семантическом веб-рендерере и нативной сцене действие доступно через Enter и пробел.	Свойства ⟦0⟧ и ⟦1⟧ ставят иконку перед текстом или после него. Для кнопки с одной иконкой передайте ⟦2⟧ и задайте доступное имя через ⟦3⟧. В вебе и настольном приложении кнопку можно нажать клавишами Enter и Пробел.	Use ⟦0⟧ or ⟦1⟧ to place an icon before or after the label. For an icon-only button, pass ⟦2⟧ and provide an accessible name in ⟦3⟧. On the web and desktop, Enter and Space activate the button.	使用 ⟦0⟧ 或 ⟦1⟧ 将图标放在标签前或标签后。纯图标按钮需要传入 ⟦2⟧，并在 ⟦3⟧ 中提供无障碍名称。在 Web 和桌面端，按 Enter 或空格可激活按钮。	Mit ⟦0⟧ oder ⟦1⟧ platzieren Sie ein Symbol vor oder nach der Beschriftung. Für eine Schaltfläche nur mit Symbol verwenden Sie ⟦2⟧ und geben in ⟦3⟧ einen barrierefreien Namen an. Im Browser und auf dem Desktop aktivieren Eingabe- und Leertaste die Schaltfläche.	Usa ⟦0⟧ o ⟦1⟧ para colocar el icono antes o después del texto. Para un botón que solo muestra un icono, pasa ⟦2⟧ y proporciona un nombre accesible en ⟦3⟧. En la web y en el escritorio, Intro y la barra espaciadora activan el botón.
+⟦0⟧ листов	⟦0⟧ листов	⟦0⟧ sheets	⟦0⟧ 张	⟦0⟧ Blatt	⟦0⟧ hojas
+⟦0⟧ сохраняет текст и подавляет повторное действие до завершения операции. ⟦1⟧ блокирует действие и рендерит приглушённый вариант. Для переключаемой команды передавайте её текущее состояние через ⟦2⟧.	⟦0⟧ сохраняет текст и блокирует повторное нажатие до завершения операции. ⟦1⟧ отключает действие и приглушает кнопку. Для команды-переключателя передавайте текущее состояние в ⟦2⟧.	⟦0⟧ keeps the label visible and prevents repeat activation until the operation finishes. ⟦1⟧ disables the action and dims the button. Pass the current toggle state through ⟦2⟧.	⟦0⟧ 保留标签，并阻止在操作完成前重复激活。⟦1⟧ 禁用操作，并将按钮显示为弱化状态。可切换操作的当前状态通过 ⟦2⟧ 传入。	⟦0⟧ lässt die Beschriftung sichtbar und verhindert eine erneute Auslösung vor Abschluss der Aktion. ⟦1⟧ deaktiviert die Aktion und dämpft die Schaltfläche. Den aktuellen Umschaltzustand übergeben Sie über ⟦2⟧.	⟦0⟧ mantiene visible el texto e impide repetir la acción antes de que termine. ⟦1⟧ desactiva la acción y atenúa el botón. Pasa el estado actual de una acción conmutada mediante ⟦2⟧.

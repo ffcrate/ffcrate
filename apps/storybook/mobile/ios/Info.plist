@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSMotionUsageDescription</key>
+    <string>Read step counts when requested in the system services demo.</string>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleDisplayName</key><string>FFCrate Storybook</string>
+    <key>CFBundleExecutable</key><string>ffcrate-mobile-storybook</string>
+    <key>CFBundleIdentifier</key><string>local.factory.ffcrate.storybook</string>
+    <key>CFBundleName</key><string>FFCrate Storybook</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleIconFiles</key><array><string>FFCrateIcon</string></array>
+    <key>CFBundleURLTypes</key>
+    <array><dict>
+        <key>CFBundleTypeRole</key><string>Editor</string>
+        <key>CFBundleURLSchemes</key><array><string>local.factory.ffcrate.storybook</string></array>
+    </dict></array>
+    <key>LSRequiresIPhoneOS</key><true/>
+    <key>UIBackgroundModes</key><array><string>fetch</string><string>processing</string><string>audio</string></array>
+    <key>CFBundleDocumentTypes</key><array><dict>
+        <key>CFBundleTypeName</key><string>PDF Document</string>
+        <key>CFBundleTypeRole</key><string>Viewer</string>
+        <key>LSItemContentTypes</key><array><string>com.adobe.pdf</string></array>
+        <key>LSHandlerRank</key><string>Alternate</string>
+    </dict></array>
+    <key>FFCrateShareRoute</key><string>local.factory.ffcrate.storybook://app/files-and-transfers/</string>
+    <key>BGTaskSchedulerPermittedIdentifiers</key>
+    <array><string>local.factory.ffcrate.storybook.refresh</string></array>
+    <key>MinimumOSVersion</key><string>15.0</string>
+    <key>NSFaceIDUsageDescription</key><string>Verify access to the FFCrate Storybook.</string>
+    <key>NSPhotoLibraryUsageDescription</key><string>Browse media in the FFCrate media library example.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key><string>Save media you choose to your photo library.</string>
+    <key>NSCameraUsageDescription</key><string>Capture a photo or video in the Storybook example.</string>
+    <key>NSMicrophoneUsageDescription</key><string>Record audio in the Storybook example.</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>Transcribe speech in the Storybook example.</string>
+    <key>NSContactsUsageDescription</key><string>Read contacts you approve in the Storybook example.</string>
+    <key>NSCalendarsUsageDescription</key><string>Read calendar events in the Storybook example.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key><string>Read calendar events in the Storybook example.</string>
+    <key>NSLocationWhenInUseUsageDescription</key><string>Show the location returned by the device API.</string>
+    <key>NSMotionUsageDescription</key><string>Read motion samples for the Storybook sensor example.</string>
+    <key>UILaunchScreen</key><dict/>
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+        <key>UIApplicationSupportsMultipleScenes</key><false/>
+    </dict>
+    <key>UIDeviceFamily</key><array><integer>1</integer><integer>2</integer></array>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+</dict>
+</plist>

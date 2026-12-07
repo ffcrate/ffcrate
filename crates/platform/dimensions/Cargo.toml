@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-dimensions"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Logical window measurements and safe areas for FFCrate"
+
+[dependencies]
+ffcrate-safe-area = { workspace = true }

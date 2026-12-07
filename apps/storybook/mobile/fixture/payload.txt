@@ -1,0 +1,1 @@
+FFCrate mobile updater smoke test. This is a data fixture and has no executable code.

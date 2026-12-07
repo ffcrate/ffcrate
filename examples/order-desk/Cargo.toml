@@ -1,0 +1,31 @@
+[package]
+name = "ffcrate-order-desk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Runnable checkpoints for the FFCrate guides"
+publish = false
+default-run = "order-desk"
+
+[features]
+default = ["desktop"]
+desktop = ["ffcrate/desktop"]
+web = ["ffcrate/web"]
+
+[dependencies]
+ffcrate.workspace = true
+
+[dev-dependencies]
+ffcrate-testkit = { workspace = true }
+
+[[bin]]
+name = "order-desk"
+path = "src/main.rs"
+required-features = ["desktop"]
+
+[[bin]]
+name = "order-desk-html"
+path = "src/html.rs"
+required-features = ["web"]

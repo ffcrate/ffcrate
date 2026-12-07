@@ -1,0 +1,39 @@
+en-US	en	en	en-ru-uk.tzf.gz	English	English
+ru-RU	ru	ru	en-ru-uk.tzf.gz	Russian	Русский
+uk-UA	uk	uk	en-ru-uk.tzf.gz	Ukrainian	Українська
+es-ES	es	es	en-es-it-pt.tzf.gz	Spanish	Español
+it-IT	it	it	en-es-it-pt.tzf.gz	Italian	Italiano
+pt-PT	pt	pt	en-es-it-pt.tzf.gz	Portuguese	Português
+uz-Latn	uz-Latn	uz	uz.tzf.gz	Uzbek (Latin)	Oʻzbekcha
+uz-Latn-x-mixed	uz-Latin-Russian		uz.tzf.gz	Uzbek (mixed)	Oʻzbekcha
+uz-Cyrl	uz-Cyrl		uz.tzf.gz	Uzbek (Cyrillic)	Ўзбекча
+fa-IR	fa	fa	en-fa.tzf.gz	Persian	فارسی
+km-KH	km	km	en-km.tzf.gz	Khmer	ខ្មែរ
+ar	ar	ar	ar.tzf.gz	Arabic (standard)	العربية
+ar-EG	ar-EG		ar.tzf.gz	Arabic (Egyptian)	مصري
+ar-x-levant	ar-Levantine		ar.tzf.gz	Arabic (Levantine)	شامي
+ar-x-gulf	ar-Gulf		ar.tzf.gz	Arabic (Gulf)	خليجي
+ar-IQ	ar-IQ		ar.tzf.gz	Arabic (Iraqi)	عراقي
+ar-MA	ar-MA		ar.tzf.gz	Arabic (Moroccan)	دارجة مغربية
+ar-DZ	ar-DZ		ar.tzf.gz	Arabic (Algerian)	دارجة جزائرية
+ar-TN	ar-TN		ar.tzf.gz	Arabic (Tunisian)	تونسي
+ar-LY	ar-LY		ar.tzf.gz	Arabic (Libyan)	ليبي
+ar-SD	ar-SD		ar.tzf.gz	Arabic (Sudanese)	سوداني
+ar-YE	ar-YE		ar.tzf.gz	Arabic (Yemeni)	يمني
+ar-MR	ar-MR		ar.tzf.gz	Arabic (Mauritanian)	حسانية
+id-ID	id	id	id-ms.tzf.gz	Indonesian	Bahasa Indonesia
+ms-MY	ms	ms	id-ms.tzf.gz	Malay	Bahasa Melayu
+fr-FR	fr	fr	fr-de.tzf.gz	French	Français
+de-DE	de	de	fr-de.tzf.gz	German	Deutsch
+zh-Hans	zh-Hans	zh	zh.tzf.gz	Chinese (simplified)	简体中文
+zh-Hant	zh-Hant		zh.tzf.gz	Chinese (traditional)	繁體中文
+tr-TR	tr	tr	tr-az.tzf.gz	Turkish	Türkçe
+az-AZ	az	az	tr-az.tzf.gz	Azerbaijani	Azərbaycanca
+hi-IN	hi	hi	hi-mr-ur.tzf.gz	Hindi	हिन्दी
+hi-Deva	hi-Deva		hi-mr-ur.tzf.gz	Hindi (Devanagari only)	हिन्दी
+mr-IN	mr	mr	hi-mr-ur.tzf.gz	Marathi	मराठी
+mr-Deva	mr-Deva		hi-mr-ur.tzf.gz	Marathi (Devanagari only)	मराठी
+ur-PK	ur	ur	hi-mr-ur.tzf.gz	Urdu	اردو
+pl-PL	pl	pl	pl-cs-sk.tzf.gz	Polish	Polski
+cs-CZ	cs	cs	pl-cs-sk.tzf.gz	Czech	Čeština
+sk-SK	sk	sk	pl-cs-sk.tzf.gz	Slovak	Slovenčina

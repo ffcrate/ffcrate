@@ -1,0 +1,18 @@
+[package]
+name = "ffcrate-gallery-live-scene"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[features]
+live = ["ffcrate/live"]
+
+[dependencies]
+ffcrate = { workspace = true }
+ffcrate-gallery-scene = { workspace = true }

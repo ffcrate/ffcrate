@@ -1,0 +1,23 @@
+[package]
+name = "ffcrate-preview"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+publish = false
+description = "FFCrate Scene host for interactive device previews"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[features]
+gallery = ["dep:ffcrate-gallery-scene", "dep:ffcrate-table", "dep:ffcrate-order-desk", "dep:ffcrate-night-signal", "dep:ffcrate-field-notes", "ffcrate/web"]
+
+[dependencies]
+ffcrate = { workspace = true, features = ["i18n", "viewport"] }
+ffcrate-gallery-scene = { workspace = true, optional = true }
+ffcrate-night-signal = { workspace = true, optional = true }
+ffcrate-field-notes = { workspace = true, optional = true }
+ffcrate-order-desk = { workspace = true, optional = true }
+ffcrate-table = { workspace = true, optional = true }

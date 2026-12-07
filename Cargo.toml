@@ -1,0 +1,233 @@
+[package]
+name = "ffcrate"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+build = "crates/ffcrate/build.rs"
+description = "Native retained-mode Rust UI with a first-party component and layout engine"
+include = [
+    "/README.md",
+    "/apps/docs-site/examples/",
+    "/assets/brand/ffcrate.svg",
+    "/assets/readme/counter.png",
+    "/assets/test/ota/",
+    "/crates/ffcrate/",
+    "/examples/counter.rs",
+    "/examples/migration_routes/",
+    "/tests/*.rs",
+    "/tests/fixtures/",
+]
+
+[package.metadata.docs.rs]
+all-features = true
+
+[workspace]
+resolver = "3"
+default-members = [".", "apps/storybook/desktop"]
+members = [
+    # SDK
+    ".",
+    "db",
+    "files",
+    "phone",
+    "crates/macros",
+    # Libraries
+    "crates/foundation/*",
+    "crates/components/*",
+    "crates/data/*",
+    "crates/platform/*",
+    # Storybook
+    "apps/storybook/desktop",
+    "apps/storybook/scene",
+    "apps/storybook/dev-scene",
+    "apps/storybook/mobile",
+    "apps/storybook/web",
+    "examples/field-notes",
+    "examples/night-signal",
+    "examples/order-desk",
+    # Tools
+    "tools/icon-font",
+    "tools/pack",
+    "tools/preview",
+    "tools/testkit",
+]
+
+[workspace.package]
+version = "0.9.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+license-file = "LICENSE"
+repository = "https://github.com/ffcrate/ffcrate"
+
+[workspace.dependencies]
+ffcrate = { version = "0.9.0", path = ".", default-features = false }
+ffcrate-android-bridge = { version = "0.9.0", path = "crates/platform/android-bridge" }
+ffcrate-assets = { version = "0.9.0", path = "crates/data/assets" }
+ffcrate-bottom-sheet = { version = "0.9.0", path = "crates/components/bottom-sheet" }
+ffcrate-cache = { version = "0.9.0", path = "crates/data/cache" }
+ffcrate-charts = { version = "0.9.0", path = "crates/components/charts" }
+ffcrate-crypto = { version = "0.9.0", path = "crates/foundation/crypto", default-features = false }
+ffcrate-db = { version = "0.9.0", path = "db" }
+ffcrate-dimensions = { version = "0.9.0", path = "crates/platform/dimensions" }
+ffcrate-dnd = { version = "0.9.0", path = "crates/foundation/dnd" }
+ffcrate-files = { version = "0.9.0", path = "files" }
+ffcrate-field-notes = { path = "examples/field-notes" }
+ffcrate-fingerprint = { version = "0.9.0", path = "crates/foundation/fingerprint" }
+ffcrate-gallery = { path = "apps/storybook/desktop" }
+ffcrate-gallery-live-scene = { path = "apps/storybook/dev-scene" }
+ffcrate-gallery-scene = { path = "apps/storybook/scene" }
+ffcrate-html = { version = "0.9.0", path = "crates/components/html" }
+ffcrate-http = { version = "0.9.0", path = "crates/data/http" }
+ffcrate-i18n = { version = "0.9.0", path = "crates/foundation/i18n" }
+ffcrate-icon-font = { path = "tools/icon-font" }
+ffcrate-image = { version = "0.9.0", path = "crates/foundation/image" }
+ffcrate-local-auth = { version = "0.9.0", path = "crates/platform/local-auth" }
+ffcrate-macros = { version = "0.9.0", path = "crates/macros" }
+ffcrate-maps = { version = "0.9.0", path = "crates/components/maps" }
+ffcrate-mask = { version = "1.0.0", path = "crates/foundation/mask" }
+ffcrate-media = { version = "0.9.0", path = "crates/platform/media" }
+ffcrate-media-stream = { version = "0.9.0", path = "crates/platform/media-stream" }
+ffcrate-media-library = { version = "0.9.0", path = "crates/platform/media-library" }
+ffcrate-mobile-storybook = { path = "apps/storybook/mobile" }
+ffcrate-notifications = { version = "0.9.0", path = "crates/platform/notifications" }
+ffcrate-orientation = { version = "0.9.0", path = "crates/platform/orientation" }
+ffcrate-pack = { path = "tools/pack" }
+ffcrate-phone = { version = "0.9.0", path = "phone" }
+ffcrate-pickers = { version = "0.9.0", path = "crates/components/pickers" }
+ffcrate-preview = { path = "tools/preview" }
+ffcrate-night-signal = { path = "examples/night-signal", default-features = false }
+ffcrate-order-desk = { path = "examples/order-desk", default-features = false }
+ffcrate-safe-area = { version = "0.9.0", path = "crates/platform/safe-area" }
+ffcrate-secrets = { version = "0.9.0", path = "crates/platform/secrets" }
+ffcrate-shaders = { version = "0.9.0", path = "crates/foundation/shaders", default-features = false }
+ffcrate-storage = { version = "0.9.0", path = "crates/data/storage" }
+ffcrate-system = { version = "0.9.0", path = "crates/platform/system" }
+ffcrate-table = { version = "0.9.0", path = "crates/components/table" }
+ffcrate-temporal = { version = "1.0.0", path = "crates/foundation/temporal" }
+ffcrate-web-storybook = { path = "apps/storybook/web" }
+ffcrate-webview = { version = "0.9.0", path = "crates/platform/webview" }
+ffcrate-webrtc = { version = "0.9.0", path = "crates/platform/webrtc" }
+ffcrate-blob = { version = "0.9.0", path = "crates/data/blob" }
+ffcrate-application = { version = "0.9.0", path = "crates/platform/application" }
+ffcrate-constants = { version = "0.9.0", path = "crates/platform/constants" }
+ffcrate-build-properties = { version = "0.9.0", path = "crates/platform/build-properties" }
+ffcrate-network = { version = "0.9.0", path = "crates/platform/network" }
+ffcrate-playback = { version = "0.9.0", path = "crates/platform/playback" }
+ffcrate-audio = { version = "0.9.0", path = "crates/platform/audio" }
+ffcrate-video = { version = "0.9.0", path = "crates/platform/video" }
+ffcrate-auth-session = { version = "0.9.0", path = "crates/platform/auth-session" }
+ffcrate-pdf = { version = "0.9.0", path = "crates/platform/pdf" }
+ffcrate-print = { version = "0.9.0", path = "crates/platform/print" }
+ffcrate-snapshot = { version = "0.9.0", path = "crates/platform/snapshot" }
+ffcrate-brownfield = { version = "0.9.0", path = "crates/platform/brownfield" }
+ffcrate-transfer = { version = "0.9.0", path = "crates/data/transfer" }
+ffcrate-testkit = { version = "0.9.0", path = "tools/testkit" }
+ffcrate-share = { version = "0.9.0", path = "crates/platform/share" }
+ffcrate-speech = { version = "0.9.0", path = "crates/platform/speech" }
+ffcrate-live-transcription = { version = "0.9.0", path = "crates/platform/live-transcription" }
+ffcrate-graphics = { version = "0.9.0", path = "crates/components/graphics" }
+ffcrate-diagnostics = { version = "0.9.0", path = "crates/platform/diagnostics" }
+ffcrate-widgets = { version = "0.9.0", path = "crates/platform/widgets" }
+ffcrate-app-intents = { version = "0.9.0", path = "crates/platform/app-intents" }
+
+[lib]
+path = "crates/ffcrate/src/lib.rs"
+
+[features]
+default = ["desktop"]
+desktop = ["viewport", "dep:ffcrate-android-bridge", "ffcrate-shaders/metal", "ffcrate-crypto/std"]
+mobile = ["desktop", "files"]
+live = []
+ota = ["desktop", "dep:ffcrate-http"]
+web = ["viewport"]
+safe-area = ["dep:ffcrate-safe-area"]
+dimensions = ["dep:ffcrate-dimensions", "safe-area"]
+orientation = ["dep:ffcrate-orientation"]
+i18n = ["dep:ffcrate-i18n"]
+viewport = ["dimensions", "orientation"]
+files = ["dep:ffcrate-files"]
+storage = ["dep:ffcrate-storage"]
+db = ["dep:ffcrate-db", "files"]
+assets = ["dep:ffcrate-assets"]
+cache = ["dep:ffcrate-cache", "assets", "files", "ffcrate-assets/cache"]
+secrets = ["dep:ffcrate-secrets"]
+local-auth = ["dep:ffcrate-local-auth"]
+media-library = ["dep:ffcrate-media-library"]
+lottie = ["ffcrate-media/lottie-raster"]
+webrtc = ["dep:ffcrate-webrtc", "ffcrate-media/webrtc"]
+webview = ["dep:ffcrate-webview"]
+webview2 = ["desktop", "webview"]
+audio = ["dep:ffcrate-audio"]
+video = ["dep:ffcrate-video"]
+network = ["dep:ffcrate-network", "dep:ffcrate-http"]
+network-graphql = ["network", "ffcrate-network/graphql"]
+apple-age-range = []
+auth-session = ["dep:ffcrate-auth-session"]
+app-info = ["dep:ffcrate-application", "dep:ffcrate-constants"]
+document-services = ["dep:ffcrate-pdf", "dep:ffcrate-print", "dep:ffcrate-snapshot"]
+blob = ["dep:ffcrate-blob"]
+transfer = ["dep:ffcrate-transfer", "files"]
+share-inbox = ["dep:ffcrate-share", "files"]
+speech = ["dep:ffcrate-speech"]
+live-transcription = ["dep:ffcrate-live-transcription"]
+release-diagnostics = ["dep:ffcrate-diagnostics"]
+agent = []
+
+[dependencies]
+ffcrate-macros = { workspace = true }
+ffcrate-temporal = { workspace = true }
+ffcrate-mask = { workspace = true }
+ffcrate-phone = { workspace = true }
+ffcrate-dnd = { workspace = true }
+ffcrate-crypto = { workspace = true }
+ffcrate-image = { workspace = true }
+ffcrate-media = { workspace = true }
+ffcrate-webrtc = { workspace = true, optional = true }
+ffcrate-shaders = { workspace = true }
+ffcrate-notifications = { workspace = true }
+ffcrate-system = { workspace = true }
+ffcrate-safe-area = { workspace = true, optional = true }
+ffcrate-dimensions = { workspace = true, optional = true }
+ffcrate-orientation = { workspace = true, optional = true }
+ffcrate-i18n = { workspace = true, optional = true }
+ffcrate-http = { workspace = true, optional = true }
+ffcrate-files = { workspace = true, optional = true }
+ffcrate-storage = { workspace = true, optional = true }
+ffcrate-db = { workspace = true, optional = true }
+ffcrate-assets = { workspace = true, optional = true }
+ffcrate-cache = { workspace = true, optional = true }
+ffcrate-secrets = { workspace = true, optional = true }
+ffcrate-local-auth = { workspace = true, optional = true }
+ffcrate-media-library = { workspace = true, optional = true }
+ffcrate-webview = { workspace = true, optional = true }
+ffcrate-audio = { workspace = true, optional = true }
+ffcrate-video = { workspace = true, optional = true }
+ffcrate-network = { workspace = true, optional = true }
+ffcrate-auth-session = { workspace = true, optional = true }
+ffcrate-application = { workspace = true, optional = true }
+ffcrate-constants = { workspace = true, optional = true }
+ffcrate-pdf = { workspace = true, optional = true }
+ffcrate-print = { workspace = true, optional = true }
+ffcrate-snapshot = { workspace = true, optional = true }
+ffcrate-blob = { workspace = true, optional = true }
+ffcrate-transfer = { workspace = true, optional = true }
+ffcrate-share = { workspace = true, optional = true }
+ffcrate-speech = { workspace = true, optional = true }
+ffcrate-live-transcription = { workspace = true, optional = true }
+ffcrate-diagnostics = { workspace = true, optional = true }
+
+[target.'cfg(target_os = "android")'.dependencies]
+ffcrate-android-bridge = { workspace = true, optional = true }
+
+[build-dependencies]
+ffcrate-build-properties = { workspace = true }
+
+[profile.web-dev]
+inherits = "release"
+debug-assertions = true
+
+[[example]]
+name = "counter"
+required-features = ["desktop"]

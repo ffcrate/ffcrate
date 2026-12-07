@@ -1,0 +1,12 @@
+[package]
+name = "ffcrate-graphics"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Glass surfaces, mesh gradients and graphics surfaces for FFCrate"
+
+[dependencies]
+ffcrate = { workspace = true }
+ffcrate-system = { workspace = true }

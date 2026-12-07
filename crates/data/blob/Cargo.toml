@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-blob"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Blob, MIME types and bounded binary reads"
+
+[dependencies]
+ffcrate-system = { workspace = true }

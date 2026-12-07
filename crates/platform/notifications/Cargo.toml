@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-notifications"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Typed toast queues and system notification contracts for FFCrate"
+
+[dependencies]
+ffcrate-system = { workspace = true }

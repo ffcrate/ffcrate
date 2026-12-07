@@ -1,0 +1,17 @@
+[package]
+name = "ffcrate-i18n"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "First-party locale negotiation, message catalogs and formatting for FFCrate"
+
+[features]
+system = ["dep:ffcrate-android-bridge"]
+
+[dependencies]
+ffcrate-temporal = { workspace = true }
+
+[target.'cfg(target_os = "android")'.dependencies]
+ffcrate-android-bridge = { workspace = true, optional = true }

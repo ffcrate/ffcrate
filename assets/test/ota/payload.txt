@@ -1,0 +1,1 @@
+FFCrate Storybook offline update payload. This fixture is used to verify downloading and SHA-256 checking.

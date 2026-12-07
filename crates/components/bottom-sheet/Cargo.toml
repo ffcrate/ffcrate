@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-bottom-sheet"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Draggable, keyboard-aware bottom sheets for FFCrate"
+
+[dependencies]
+ffcrate = { workspace = true }

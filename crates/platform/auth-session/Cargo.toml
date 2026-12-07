@@ -1,0 +1,13 @@
+[package]
+name = "ffcrate-auth-session"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Durable external browser authorization sessions"
+
+[dependencies]
+ffcrate-crypto = { workspace = true, features = ["std"] }
+ffcrate-secrets = { workspace = true }
+ffcrate-storage = { workspace = true }

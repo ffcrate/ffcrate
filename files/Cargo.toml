@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-files"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "File, directory and application paths for FFCrate"
+
+[lib]
+path = "src/lib.rs"

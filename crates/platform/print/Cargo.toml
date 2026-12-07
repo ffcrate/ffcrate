@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-print"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "System print dialogs"
+
+[dependencies]
+ffcrate-system = { workspace = true }

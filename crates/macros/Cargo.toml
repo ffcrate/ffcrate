@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-macros"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "JSX and component macros for the FFCrate Rust UI framework"
+
+[lib]
+proc-macro = true

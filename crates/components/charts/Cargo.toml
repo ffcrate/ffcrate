@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-charts"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Typed charts, scales and native/SVG rendering for FFCrate"
+
+[dependencies]
+ffcrate = { workspace = true }

@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-table"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Typed tables and calendar-date filters for FFCrate"
+
+[dependencies]
+ffcrate = { workspace = true }

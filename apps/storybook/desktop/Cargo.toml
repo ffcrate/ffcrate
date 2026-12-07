@@ -1,0 +1,18 @@
+[package]
+name = "ffcrate-gallery"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+publish = false
+
+[features]
+agent = ["ffcrate/agent"]
+default = ["live"]
+live = ["ffcrate/live"]
+webview2 = ["ffcrate/webview2"]
+
+[dependencies]
+ffcrate = { workspace = true, default-features = true, features = ["ota"] }
+ffcrate-gallery-scene = { workspace = true, features = ["native-studio", "native-updates"] }

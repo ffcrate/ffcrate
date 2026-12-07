@@ -1,0 +1,157 @@
+scope	id	metric	value	source	sample	observed	start	end
+framework	react	stars	252721	https://github.com/react/react		2026-12-04		
+framework	react-native	stars	127038	https://github.com/react/react-native		2026-12-04		
+framework	expo	stars	53983	https://github.com/expo/expo		2026-12-04		
+framework	vue	stars	55275	https://github.com/vuejs/core		2026-12-04		
+framework	angular	stars	101717	https://github.com/angular/angular		2026-12-04		
+framework	flutter	stars	181582	https://github.com/flutter/flutter		2026-12-04		
+framework	swift	stars	70664	https://github.com/swiftlang/swift	Swift	2026-12-04		
+framework	kotlin-multiplatform	stars	19513	https://github.com/JetBrains/compose-multiplatform	Compose Multiplatform	2026-12-04		
+framework	kotlin	stars	23598	https://github.com/android/compose-samples	Jetpack Compose samples	2026-12-04		
+framework	java	stars	23605	https://github.com/openjdk/jdk	OpenJDK	2026-12-04		
+framework	slint	stars	24812	https://github.com/slint-ui/slint		2026-12-04		
+framework	egui	stars	32637	https://github.com/emilk/egui		2026-12-04		
+framework	nextjs	stars	143948	https://github.com/vercel/next.js		2026-12-04		
+framework	nuxt	stars	61190	https://github.com/nuxt/nuxt		2026-12-04		
+framework	svelte	stars	90200	https://github.com/sveltejs/svelte	Svelte	2026-12-04		
+framework	solidjs	stars	37084	https://github.com/solidjs/solid		2026-12-04		
+framework	dioxus	stars	40016	https://github.com/DioxusLabs/dioxus		2026-12-04		
+framework	iced	stars	32200	https://github.com/iced-rs/iced		2026-12-04		
+framework	tauri	stars	113498	https://github.com/tauri-apps/tauri		2026-12-04		
+framework	electron	stars	124287	https://github.com/electron/electron		2026-12-04		
+framework	qt	stars	3134	https://github.com/qt/qtbase	Qt Base	2026-12-04		
+framework	gtk	stars	1719	https://github.com/GNOME/gtk	GTK mirror	2026-12-04		
+framework	maui	stars	23319	https://github.com/dotnet/maui		2026-12-04		
+framework	wpf	stars	7773	https://github.com/dotnet/wpf		2026-12-04		
+framework	avalonia	stars	31912	https://github.com/AvaloniaUI/Avalonia		2026-12-04		
+framework	winui	stars	8662	https://github.com/microsoft/microsoft-ui-xaml	WinUI	2026-12-04		
+framework	ionic	stars	52788	https://github.com/ionic-team/ionic-framework	Ionic Framework	2026-12-04		
+library	react-router	stars	56660	https://github.com/remix-run/react-router		2026-12-04		
+library	tanstack-query	stars	50805	https://github.com/TanStack/query		2026-12-04		
+library	redux-toolkit	stars	11249	https://github.com/reduxjs/redux-toolkit		2026-12-04		
+library	zustand	stars	59165	https://github.com/pmndrs/zustand		2026-12-04		
+library	react-hook-form	stars	44933	https://github.com/react-hook-form/react-hook-form		2026-12-04		
+library	apollo-client	stars	19781	https://github.com/apollographql/apollo-client		2026-12-04		
+library	mui	stars	99438	https://github.com/mui/material-ui		2026-12-04		
+library	radix	stars	19779	https://github.com/radix-ui/primitives		2026-12-04		
+library	shadcn	stars	129902	https://github.com/shadcn-ui/ui		2026-12-04		
+library	tailwind	stars	99118	https://github.com/tailwindlabs/tailwindcss		2026-12-04		
+library	motion	stars	36057	https://github.com/motiondivision/motion		2026-12-04		
+library	storybook	stars	91873	https://github.com/storybookjs/storybook		2026-12-04		
+library	playwright	stars	101704	https://github.com/microsoft/playwright		2026-12-04		
+library	react-navigation	stars	24529	https://github.com/react-navigation/react-navigation		2026-12-04		
+library	gesture-handler	stars	6810	https://github.com/software-mansion/react-native-gesture-handler		2026-12-04		
+library	reanimated	stars	11119	https://github.com/software-mansion/react-native-reanimated		2026-12-04		
+library	flashlist	stars	7260	https://github.com/Shopify/flash-list		2026-12-04		
+library	rn-skia	stars	8799	https://github.com/wcandillon/react-native-skia		2026-12-04		
+library	mmkv	stars	8534	https://github.com/margelo/react-native-mmkv		2026-12-04		
+library	vision-camera	stars	9676	https://github.com/margelo/react-native-vision-camera		2026-12-04		
+library	keyboard-controller	stars	3769	https://github.com/kirillzyusko/react-native-keyboard-controller		2026-12-04		
+library	safe-area	stars	2772	https://github.com/AppAndFlow/react-native-safe-area-context		2026-12-04		
+library	lottie	stars	32786	https://github.com/airbnb/lottie-web	lottie-web	2026-12-04		
+library	sentry	stars	1828	https://github.com/getsentry/sentry-react-native	Sentry for React Native	2026-12-04		
+library	react-native-maps	stars	16017	https://github.com/react-native-maps/react-native-maps		2026-12-04		
+library	vue-router	stars	4715	https://github.com/vuejs/router	Vue Router 4	2026-12-04		
+library	pinia	stars	14776	https://github.com/vuejs/pinia		2026-12-04		
+library	nuxt	stars	61190	https://github.com/nuxt/nuxt	Nuxt	2026-12-04		
+library	vuetify	stars	41048	https://github.com/vuetifyjs/vuetify		2026-12-04		
+library	vueuse	stars	22403	https://github.com/vueuse/vueuse		2026-12-04		
+library	vue-i18n	stars	2723	https://github.com/intlify/vue-i18n		2026-12-04		
+library	vite	stars	84356	https://github.com/vitejs/vite		2026-12-04		
+library	vitest	stars	17633	https://github.com/vitest-dev/vitest		2026-12-04		
+library	rxjs	stars	31727	https://github.com/ReactiveX/rxjs		2026-12-04		
+library	ngrx	stars	8339	https://github.com/ngrx/platform		2026-12-04		
+library	angular-material	stars	25053	https://github.com/angular/components	Material and CDK	2026-12-04		
+library	riverpod	stars	7437	https://github.com/rrousselGit/riverpod		2026-12-04		
+library	flutter-bloc	stars	12496	https://github.com/felangel/bloc		2026-12-04		
+library	dio	stars	12844	https://github.com/cfug/dio		2026-12-04		
+library	drift	stars	3306	https://github.com/simolus3/drift		2026-12-04		
+library	freezed	stars	2198	https://github.com/rrousselGit/freezed		2026-12-04		
+library	flutter-firebase	stars	9282	https://github.com/firebase/flutterfire		2026-12-04		
+library	swift-package-manager	stars	10258	https://github.com/swiftlang/swift-package-manager		2026-12-04		
+library	compose-multiplatform	stars	19513	https://github.com/JetBrains/compose-multiplatform		2026-12-04		
+library	ktor	stars	14587	https://github.com/ktorio/ktor	Ktor	2026-12-04		
+library	sqldelight	stars	6908	https://github.com/sqldelight/sqldelight		2026-12-04		
+library	koin	stars	10032	https://github.com/InsertKoinIO/koin		2026-12-04		
+library	decompose	stars	2887	https://github.com/arkivanov/Decompose		2026-12-04		
+library	kotlin-flow	stars	13822	https://github.com/Kotlin/kotlinx.coroutines		2026-12-04		
+library	coil	stars	11969	https://github.com/coil-kt/coil		2026-12-04		
+library	media3	stars	3104	https://github.com/androidx/media		2026-12-04		
+library	hilt	stars	17689	https://github.com/google/dagger	Dagger	2026-12-04		
+library	javafx	stars	3315	https://github.com/openjdk/jfx		2026-12-04		
+library	hibernate	stars	6493	https://github.com/hibernate/hibernate-orm		2026-12-04		
+library	junit	stars	7065	https://github.com/junit-team/junit-framework		2026-12-04		
+library	egui-plot	stars	494	https://github.com/emilk/egui_plot		2026-12-04		
+library	wgpu	stars	18702	https://github.com/gfx-rs/wgpu		2026-12-04		
+library	winit	stars	6317	https://github.com/rust-windowing/winit		2026-12-04		
+library	swr	stars	32492	https://github.com/vercel/swr		2026-12-04		
+library	sveltekit	stars	20936	https://github.com/sveltejs/kit		2026-12-04		
+library	solid-router	stars	1333	https://github.com/solidjs/solid-router		2026-12-04		
+library	druid	stars	9695	https://github.com/linebender/druid		2026-12-04		
+library	tauri	stars	113498	https://github.com/tauri-apps/tauri	Tauri	2026-12-04		
+library	electron-builder	stars	14733	https://github.com/electron-userland/electron-builder		2026-12-04		
+library	electron-store	stars	5032	https://github.com/sindresorhus/electron-store		2026-12-04		
+library	qt-quick	stars	301	https://github.com/qt/qtdeclarative	Qt Declarative	2026-12-04		
+library	qt-multimedia	stars	123	https://github.com/qt/qtmultimedia		2026-12-04		
+library	glib	stars	1778	https://github.com/GNOME/glib	GLib mirror	2026-12-04		
+library	sqlite	stars	11240	https://github.com/sqlite/sqlite	SQLite mirror	2026-12-04		
+library	community-toolkit	stars	3777	https://github.com/CommunityToolkit/dotnet	CommunityToolkit.Mvvm	2026-12-04		
+library	skia-sharp	stars	5654	https://github.com/mono/SkiaSharp		2026-12-04		
+library	winui	stars	8662	https://github.com/microsoft/microsoft-ui-xaml	WinUI	2026-12-04		
+library	reactiveui	stars	8558	https://github.com/reactiveui/ReactiveUI		2026-12-04		
+library	capacitor	stars	17215	https://github.com/ionic-team/capacitor		2026-12-04		
+library	tanstack-table	stars	28706	https://github.com/TanStack/table		2026-12-04		
+library	zod	stars	44601	https://github.com/colinhacks/zod		2026-12-04		
+library	nativewind	stars	8133	https://github.com/nativewind/nativewind		2026-12-04		
+library	native-html	stars	3653	https://github.com/meliorence/react-native-render-html		2026-12-04		
+library	react-native-svg	stars	8020	https://github.com/software-mansion/react-native-svg		2026-12-04		
+library	bottom-sheet	stars	9113	https://github.com/gorhom/react-native-bottom-sheet		2026-12-04		
+library	rive	stars	1275	https://github.com/rive-app/rive-runtime	Rive native runtime	2026-12-04		
+library	gsap	stars	31767	https://github.com/greensock/GSAP		2026-12-04		
+library	retrofit	stars	43945	https://github.com/lysine-dev/retrofit	Retrofit	2026-12-04		
+library	swift-tca	stars	15047	https://github.com/pointfreeco/swift-composable-architecture		2026-12-04		
+library	alamofire	stars	42396	https://github.com/Alamofire/Alamofire		2026-12-04		
+library	kingfisher	stars	24422	https://github.com/onevcat/Kingfisher		2026-12-04		
+library	flutter-provider	stars	5248	https://github.com/rrousselGit/provider		2026-12-04		
+library	flutter-hooks	stars	3327	https://github.com/rrousselGit/flutter_hooks		2026-12-04		
+library	axios	stars	109527	https://github.com/axios/axios		2026-12-04		
+library	tanstack-virtual	stars	7226	https://github.com/TanStack/virtual		2026-12-04		
+library	react-testing-library	stars	19706	https://github.com/testing-library/react-testing-library		2026-12-04		
+library	primevue	stars	14448	https://github.com/primefaces/primevue		2026-12-04		
+library	vee-validate	stars	11255	https://github.com/logaretm/vee-validate		2026-12-04		
+library	ngx-translate	stars	4660	https://github.com/ngx-translate/core		2026-12-04		
+library	flutter-permission-handler	stars	2174	https://github.com/Baseflow/flutter-permission-handler		2026-12-04		
+library	snapkit	stars	20345	https://github.com/SnapKit/SnapKit		2026-12-04		
+library	afnetworking	stars	33311	https://github.com/AFNetworking/AFNetworking		2026-12-04		
+library	sdwebimage	stars	25611	https://github.com/SDWebImage/SDWebImage		2026-12-04		
+library	jackson	stars	2378	https://github.com/FasterXML/jackson-core	Jackson Core	2026-12-04		
+library	embedded-graphics	stars	1355	https://github.com/embedded-graphics/embedded-graphics		2026-12-04		
+library	svelte-i18n	stars	1378	https://github.com/kaisermann/svelte-i18n		2026-12-04		
+library	solid-primitives	stars	1580	https://github.com/solidjs-community/solid-primitives		2026-12-04		
+library	iced-aw	stars	694	https://github.com/iced-rs/iced_aw		2026-12-04		
+library	electron-log	stars	1478	https://github.com/megahertz/electron-log		2026-12-04		
+library	gstreamer	stars	3381	https://github.com/GStreamer/gstreamer	GStreamer mirror	2026-12-04		
+library	gtk-rs	stars	2360	https://github.com/gtk-rs/gtk4-rs		2026-12-04		
+library	sqlite-net	stars	4453	https://github.com/praeclarum/sqlite-net		2026-12-04		
+library	mahapps	stars	9841	https://github.com/MahApps/MahApps.Metro		2026-12-04		
+library	fluentavalonia	stars	1630	https://github.com/amwx/FluentAvalonia		2026-12-04		
+library	winui-community-toolkit	stars	1099	https://github.com/CommunityToolkit/Windows		2026-12-04		
+library	ionic-storage	stars	456	https://github.com/ionic-team/ionic-storage		2026-12-04		
+library	angular-router	npm	7426634	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/@angular/router	@angular/router	2026-12-04	2026-11-26	2026-12-02
+library	worklets	npm	14081926	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/react-native-worklets	react-native-worklets	2026-12-04	2026-11-26	2026-12-02
+library	expo-router	npm	12051432	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/expo-router	expo-router	2026-12-04	2026-11-26	2026-12-02
+library	expo-updates	npm	7826952	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/expo-updates	expo-updates	2026-12-04	2026-11-26	2026-12-02
+library	expo-camera	npm	4957664	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/expo-camera	expo-camera	2026-12-04	2026-11-26	2026-12-02
+library	expo-sqlite	npm	3325590	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/expo-sqlite	expo-sqlite	2026-12-04	2026-11-26	2026-12-02
+library	expo-secure-store	npm	12116240	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/expo-secure-store	expo-secure-store	2026-12-04	2026-11-26	2026-12-02
+library	expo-notifications	npm	10185132	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/expo-notifications	expo-notifications	2026-12-04	2026-11-26	2026-12-02
+library	expo-auth-session	npm	2826838	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/expo-auth-session	expo-auth-session	2026-12-04	2026-11-26	2026-12-02
+library	expo-file-system	npm	17230652	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/expo-file-system	expo-file-system	2026-12-04	2026-11-26	2026-12-02
+library	expo-task-manager	npm	3134578	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/expo-task-manager	expo-task-manager	2026-12-04	2026-11-26	2026-12-02
+library	expo-image	npm	7683290	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/expo-image	expo-image	2026-12-04	2026-11-26	2026-12-02
+library	expo-location	npm	4307222	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/expo-location	expo-location	2026-12-04	2026-11-26	2026-12-02
+library	expo-print	npm	1333689	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/expo-print	expo-print	2026-12-04	2026-11-26	2026-12-02
+library	tauri-updater	npm	1521216	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/@tauri-apps/plugin-updater	@tauri-apps/plugin-updater	2026-12-04	2026-11-26	2026-12-02
+library	tauri-store	npm	337515	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/@tauri-apps/plugin-store	@tauri-apps/plugin-store	2026-12-04	2026-11-26	2026-12-02
+library	tauri-plugin-shell	npm	828634	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/@tauri-apps/plugin-shell	@tauri-apps/plugin-shell	2026-12-04	2026-11-26	2026-12-02
+library	tauri-dialog	npm	1595452	https://api.npmjs.org/downloads/point/2026-11-26:2026-12-02/@tauri-apps/plugin-dialog	@tauri-apps/plugin-dialog	2026-12-04	2026-11-26	2026-12-02

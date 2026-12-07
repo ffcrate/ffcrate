@@ -1,0 +1,31 @@
+[package]
+name = "ffcrate-night-signal"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "A listening-room app for the FFCrate guides"
+publish = false
+default-run = "night-signal"
+
+[features]
+default = ["desktop"]
+desktop = ["ffcrate/desktop"]
+web = ["ffcrate/web"]
+
+[dependencies]
+ffcrate = { workspace = true, features = ["audio", "viewport"] }
+
+[dev-dependencies]
+ffcrate-testkit.workspace = true
+
+[[bin]]
+name = "night-signal"
+path = "src/main.rs"
+required-features = ["desktop"]
+
+[[bin]]
+name = "night-signal-html"
+path = "src/html.rs"
+required-features = ["web"]

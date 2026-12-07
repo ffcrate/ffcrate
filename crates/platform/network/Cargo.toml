@@ -1,0 +1,14 @@
+[package]
+name = "ffcrate-network"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Network snapshots, subscriptions and endpoint probes"
+
+[features]
+graphql = []
+
+[dependencies]
+ffcrate-system = { workspace = true }

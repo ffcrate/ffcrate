@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-image"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Bounded RGBA image transformations and a portable PNG encoder"
+
+[features]
+svg = []

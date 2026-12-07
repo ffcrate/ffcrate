@@ -1,0 +1,11 @@
+[package]
+name = "ffcrate-application"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+license-file.workspace = true
+repository.workspace = true
+description = "Application identity and installed build metadata"
+
+[dependencies]
+ffcrate-system = { workspace = true }
