@@ -54,6 +54,7 @@ def menus(version, expo_groups, packages):
     return {
         "home": (
             get_started,
+            GUIDE_LINKS["downloads"],
             GUIDE_LINKS["architecture"],
             ("Миграция на FFCrate", migrations.ROOT),
             ("Библиотеки", "/libraries/"),

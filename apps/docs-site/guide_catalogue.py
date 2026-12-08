@@ -18,7 +18,7 @@ COURSE_ORDER = {
 GUIDE_GROUPS = (
     ("foundation", "Framework fundamentals", ("architecture", "styling", "hooks")),
     ("workflow", "Project workflow", ("project-structure", "sqlite-queries", "contribute")),
-    ("platforms", "Platforms and distribution", ("web", "delivery")),
+    ("platforms", "Platforms and distribution", ("downloads", "web", "delivery")),
     ("ports", "Bring an existing app", ("migrate-react",)),
 )
 

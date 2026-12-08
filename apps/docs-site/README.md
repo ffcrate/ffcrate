@@ -17,6 +17,12 @@ Set `FFCRATE_WEB_PROFILE=web-dev` for a debug Web Storybook. If your toolchain s
 
 The **Documentation** button in standalone Storybook opens the local documentation on port 4392 by default. Set `FFCRATE_DOCS_URL` at build time to use a different documentation address. Storybook hosted under the documentation links to the site's home page.
 
+## GitHub Pages
+
+The `ffcrate/ffcrate.github.io` repository serves the generated documentation at the origin root. Build with `FFCRATE_DOCS_SITE_URL=https://ffcrate.github.io ./scripts/build-docs.sh`. Use a fresh output directory and set `FFCRATE_RUSTDOC_TARGET_DIR` to an isolated build directory. Keep `.nojekyll` at the site root so Pages serves Rustdoc and Storybook assets as generated.
+
+Attach the downloadable builds and their checksums to the matching release in `ffcrate/ffcrate`. Update [Downloads](../../docs/guides/downloads.md) for each published version.
+
 ## Write interface examples in JSX
 
 Follow the [homepage counter](../../examples/counter.rs) for UI in guides, Storybook and API examples. Nest tags, optional views and lists directly in `view!`. Use literal utility classes for fixed styles and typed props for computed values. Make JSX the first code panel when an equivalent Rust builder example is available. The course pages extract live JSX and Rust logic from `examples/night-signal` and `examples/field-notes`.

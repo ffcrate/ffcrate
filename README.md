@@ -4,7 +4,10 @@
   <p><strong>Rust UI for macOS, Windows, iOS, Android and the web</strong></p>
   <p>Write interfaces in JSX and application logic in Rust. Ship with first-party crates, native APIs and browser standards.</p>
   <p>
-    <a href="#run-storybook">Storybook</a> ·
+    <a href="https://ffcrate.github.io/">Documentation</a> ·
+    <a href="https://ffcrate.github.io/playground/">Open Storybook</a> ·
+    <a href="https://ffcrate.github.io/guides/downloads/">Downloads</a> ·
+    <a href="#run-storybook">Build Storybook</a> ·
     <a href="#mobile-storybook">Mobile Storybook</a> ·
     <a href="#web-storybook">Web Storybook</a> ·
     <a href="#develop-with-ai-agents">Agent tools</a> ·

@@ -6,6 +6,10 @@ variant=${1:-}
 profile=${FFCRATE_MOBILE_PROFILE:-debug}
 product=${2:-app}
 cargo_bin=${FFCRATE_DEV_CARGO:-cargo}
+version=${FFCRATE_OTA_VERSION:-0.1.0}
+case "$version" in
+    *[!0123456789.]*|.*|*.|*..*) printf 'Invalid FFCRATE_OTA_VERSION\n' >&2; exit 2 ;;
+esac
 case "$variant" in
     ios|ios-device|android) ;;
     *) printf '%s\n' 'Usage: build-mobile-storybook.sh ios|ios-device|android [app|scene]' >&2; exit 2 ;;
@@ -72,11 +76,18 @@ build_rust() {
 
 copy_assets() {
     destination=$1
-    mkdir -p "$destination/brand"
+    phone_dir=$("$cargo_bin" metadata --locked --offline --no-deps --format-version 1 | python3 -c '
+import json, pathlib, sys
+phone = next(p for p in json.load(sys.stdin)["packages"] if p["name"] == "ffcrate-phone")
+print(pathlib.Path(phone["manifest_path"]).parent)
+')
+    mkdir -p "$destination/brand" "$destination/licenses/phone"
     cp apps/storybook/assets/press.png apps/storybook/assets/ffcrate-display.ttf apps/storybook/assets/ffcrate-nav.ttf \
         apps/storybook/assets/ffcrate-controls.ttf apps/storybook/assets/sample-motion.mp4 apps/storybook/assets/sample-report.pdf \
         apps/storybook/assets/sample-tone.wav "$destination/"
     cp assets/brand/ffcrate-64.png "$destination/brand/"
+    cp LICENSE "$destination/licenses/"
+    cp "$phone_dir/NOTICE.md" "$phone_dir/LICENSE-APACHE" "$phone_dir/LICENSE-regions-MIT" "$destination/licenses/phone/"
 }
 
 if [ "$variant" != android ]; then
@@ -99,6 +110,8 @@ if [ "$variant" != android ]; then
     mkdir -p "$bundle"
     cp "$toolchain/$ios_target/$profile/ffcrate-mobile-storybook" "$bundle/"
     cp apps/storybook/mobile/ios/Info.plist "$bundle/"
+    short_version=$(printf '%s' "$version" | cut -d. -f1-3)
+    /usr/bin/plutil -replace CFBundleShortVersionString -string "$short_version" "$bundle/Info.plist"
     python3 scripts/validate-native-manifest.py ios "$bundle/Info.plist" camera speech contacts calendar background-audio
     copy_assets "$bundle/assets"
     cp assets/brand/ffcrate-150.png "$bundle/FFCrateIcon@2x.png"
@@ -189,7 +202,7 @@ if [ "${FFCRATE_ANDROID_SIDELOAD:-0}" = 1 ]; then
 fi
 python3 scripts/validate-native-manifest.py android "$manifest" camera speech contacts calendar share-target screenshot-observation screen-capture widgets picture-in-picture
 "$build_tools/aapt2" link -I "$platform" --manifest "$manifest" \
-    --min-sdk-version "$api" --target-sdk-version "$sdk_target" --version-code 1 --version-name 0.1.0 \
+    --min-sdk-version "$api" --target-sdk-version "$sdk_target" --version-code 1 --version-name "$version" \
     -A "$output/assets" -o "$output/unaligned.apk" "$output/drawable-nodpi_ffcrate.png.flat" -R "$output/ffcrate-widgets.zip"
 (cd "$package" && zip -q -0 "$output/unaligned.apk" classes.dex "lib/$abi/libffcrate_mobile_storybook.so")
 "$build_tools/zipalign" -f -P 16 4 "$output/unaligned.apk" "$output/unsigned.apk"
