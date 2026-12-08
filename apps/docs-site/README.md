@@ -19,9 +19,23 @@ The **Documentation** button in standalone Storybook opens the local documentati
 
 ## GitHub Pages
 
-The `ffcrate/ffcrate.github.io` repository serves the generated documentation at the origin root. Build with `FFCRATE_DOCS_SITE_URL=https://ffcrate.github.io ./scripts/build-docs.sh`. Use a fresh output directory and set `FFCRATE_RUSTDOC_TARGET_DIR` to an isolated build directory. Keep `.nojekyll` at the site root so Pages serves Rustdoc and Storybook assets as generated.
+Publishing a GitHub Release from a tag that contains the release workflow builds documentation, Rustdoc and Web Storybook from that commit. Pages serves the latest stable release from `ffcrate/ffcrate.github.io` and keeps the agent exports for previous SDK versions under `/agents/`. [Release workflow](../../.github/workflows/publish-pages.yml)
 
-Attach the downloadable builds and their checksums to the matching release in `ffcrate/ffcrate`. Update [Downloads](../../docs/guides/downloads.md) for each published version.
+Run the workflow manually on `main` to refresh documentation for the current stable release. The generated SDK version must match that release's tag.
+
+Set the Pages repository to deploy from `main` at `/(root)`. Create a fine-grained GitHub token for `ffcrate/ffcrate.github.io` with `Contents` set to **Read and write**. Save it as the `FFCRATE_PAGES_TOKEN` Actions secret in `ffcrate/ffcrate`. [Pages settings](https://github.com/ffcrate/ffcrate.github.io/settings/pages) · [Actions secrets](https://github.com/ffcrate/ffcrate/settings/secrets/actions)
+
+For a local release build, use fresh directories for the site and Rustdoc.
+
+```sh
+mkdir -p target
+docs_release=$(mktemp -d target/docs-release.XXXXXX)
+FFCRATE_DOCS_SITE_URL=https://ffcrate.github.io \
+    FFCRATE_RUSTDOC_TARGET_DIR="$docs_release/rustdoc" \
+    ./scripts/build-docs.sh "$docs_release/site"
+```
+
+Attach the downloadable builds and their checksums to the matching release in `ffcrate/ffcrate` and update [Downloads](../../docs/guides/downloads.md) for each published version.
 
 ## Write interface examples in JSX
 
